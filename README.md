@@ -1,0 +1,12 @@
+# 冷启动实验室 · ColdBoot Lab
+
+> B站 / YouTube 硬核 AI 与本地算力实测频道 **「冷启动实验室」** 官方开源总仓。  
+> 每期独立归档于对应子目录，包含可复现部署命令、工作流 JSON、完整提示词与实测对比原片。
+
+## 期数索引
+
+| 期数 | 主题 | 核心内容 | 目录 / 仓库 |
+|---|---|---|---|
+| **EP.01** | SenseNova-Realita 20 分钟长视频数字人 | 四卡 RTX 5090 部署实测、三大暗坑与实时性边界 | `ep01_sensenova_realita/` |
+| **EP.02** | 扔掉 PyTorch 与连线：tela 裸机引擎 | `tela` + MiniMax-H3 INT4 部署脚本与自搭 Web 面板 | [rhvian/coldboot-lab-tela](https://github.com/rhvian/coldboot-lab-tela) |
+| **EP.03** | tela vs ComfyUI 同卡 5090 硬碰 H3 | INT4 vs FP8+NVFP4 冷热耗时、5 秒悬崖超跑与原片/工作流 | [ep03_tela_vs_comfyui/](ep03_tela_vs_comfyui/) |
