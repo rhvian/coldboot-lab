@@ -1,0 +1,143 @@
+{
+  "currency": "Flow credits",
+  "cap": 300,
+  "baseline": 962,
+  "startedAt": "2026-12-18T02:08:50.294Z",
+  "events": [
+    {
+      "at": "2026-12-18T02:08:50.294Z",
+      "step": "preflight",
+      "label": "读取授权 / 模型 / 积分，新建空画布，不动旧画布",
+      "before": 962,
+      "after": 962,
+      "spent": 0,
+      "note": "新画布 id 2d31d77a-b0bb-43f5-8731-a465ab2c334b；旧画布逐字段对比未变。"
+    },
+    {
+      "at": "2026-12-18T02:10:12.479Z",
+      "step": "F0",
+      "label": "F0 主锚点：nano2 T2I 1张（1376×768），已入新画布",
+      "before": 962,
+      "after": 962,
+      "spent": 0,
+      "jobId": "b61d1bbb-7719-4043-a1ca-b70c43ca5fad",
+      "elapsedSec": 45.2,
+      "note": "图片每日配额，Flow积分0。"
+    },
+    {
+      "at": "2026-12-18T02:15:41.931Z",
+      "step": "F1 尝试A",
+      "label": "i2i 本地F0参考图 → exit 46 上传条款 consent 弹窗，未上传未提交",
+      "before": 962,
+      "after": 962,
+      "spent": 0,
+      "jobId": "566db3c6-a9f1-4133-905b-b1a7765d2713",
+      "note": "未代用户接受 consent。"
+    },
+    {
+      "at": "2026-12-18T02:15:41.931Z",
+      "step": "F1 尝试B",
+      "label": "i2i 同项目 F0 media UUID → UUID引用被判定只能直连HTTP，但 proxy_configured 使其不可用（exit 11）；期间 API 崩溃一次已恢复",
+      "before": 962,
+      "after": 962,
+      "spent": 0,
+      "jobId": "a32cceeb-4a90-4614-b130-606598ab91ad",
+      "note": "tmp 日志显示 charged:no；服务重启后作业记录被标“服务重启导致任务中断”。"
+    },
+    {
+      "at": "2026-12-18T02:21:06.876Z",
+      "step": "S1",
+      "label": "S1 T2V 完成：omni-1.2-flash / 5s / 720p / 16:9 → 1280×720 24fps 120f",
+      "before": 962,
+      "after": 947,
+      "spent": 15,
+      "jobId": "0bcc3508-19e5-421b-955f-c123c4642cee",
+      "quotedCredits": 15,
+      "elapsedSec": 68.3,
+      "note": "media b068934f-cf68-4c93-97b8-c197f40fa65c；抽帧确认灯笼特写→平滑后拉。"
+    },
+    {
+      "at": "2026-12-18T02:21:18.879Z",
+      "step": "S1 前期尝试汇总",
+      "label": "i2i参考失败2次(上传consent / UUID直连代理阻断)；I2V UUID首帧/首尾帧失败2次(exit36 未移植)；全部 charged:no",
+      "before": 947,
+      "after": 947,
+      "spent": 0,
+      "note": "未代用户点同意；改用 T2V+原生extend。"
+    },
+    {
+      "at": "2026-12-18T02:23:26.827Z",
+      "step": "S2",
+      "label": "S2 原生 extend +5s：quoted 15 / model macaron_cookie_extend_5s / 10s 240f 1280×720",
+      "before": 947,
+      "after": 932,
+      "spent": 15,
+      "jobId": "69c22842-047e-4cb1-b874-ab404d9b707b",
+      "quotedCredits": 15,
+      "elapsedSec": 72.4,
+      "note": "同 media b068934f 原地增长；末端是运河石桥高空俯视。"
+    },
+    {
+      "at": "2026-12-18T02:25:39.075Z",
+      "step": "S3",
+      "label": "S3 extend +5s：quoted 15 / 15s 360f 1280×720 / 云开云洞、霓虹尖塔",
+      "before": 932,
+      "after": 917,
+      "spent": 15,
+      "jobId": "0952cc16-f019-4d30-8d5f-383f818a0f79",
+      "quotedCredits": 15,
+      "elapsedSec": 84.3,
+      "note": "末端14.9s云环中巨塔; 输出 extvid_1797560627496_376954/extended.mp4"
+    },
+    {
+      "at": "2026-12-18T02:27:52.662Z",
+      "step": "S4",
+      "label": "S4 extend +5s：quoted 15 / 20s 480f 1280×720 / 云开见完整赛博都市全景",
+      "before": 917,
+      "after": 902,
+      "spent": 15,
+      "jobId": "91436ea3-c4db-4b52-b409-89412f7c6f73",
+      "quotedCredits": 15,
+      "elapsedSec": 92.4,
+      "note": "18s起完整赛博都市全景；19.9s稳定高空全景。"
+    },
+    {
+      "at": "2026-12-18T02:30:31.193Z",
+      "step": "S5",
+      "label": "S5 extend +5s：quoted 15 / 25s 600f 1280×720 / 俯冲入未来街道到人眼高度",
+      "before": 902,
+      "after": 887,
+      "spent": 15,
+      "jobId": "ce644725-db68-4ef9-b466-7b70cb76e1b2",
+      "quotedCredits": 15,
+      "elapsedSec": 104.4,
+      "note": "24.9s人眼高度望向雨湿霓虹街，发光伞、蒸汽。"
+    },
+    {
+      "at": "2026-12-18T02:34:37.106Z",
+      "step": "S6",
+      "label": "S6 extend +5s：quoted 15 / 30s 720f 1280×720 / 停在亮灯茶馆门口，朱红金鱼茶纹灯收束",
+      "before": 887,
+      "after": 872,
+      "spent": 15,
+      "jobId": "c368376b-c2a7-4551-8d46-8a1e0abee5b3",
+      "quotedCredits": 15,
+      "elapsedSec": 120.5,
+      "note": "Flow 原片到30s仍缓慢前移未完全停；剪辑将做末1.5s ease-out停机。"
+    },
+    {
+      "at": "2026-12-18T02:44:44.086Z",
+      "step": "POST",
+      "label": "剪接/缓停/去音轨/六镜切片/回挂画布/总览图：0 Flow 积分",
+      "before": 872,
+      "after": 872,
+      "spent": 0,
+      "note": "成片 30.000s / 720帧 /1280×720 / 24fps / 仅视频流。"
+    }
+  ],
+  "finalCredits": 872,
+  "totalSpent": 90,
+  "budgetRemaining": 210,
+  "finalFile": "G:\\mycode\\ai_video_studio\\lantern_time_travel\\final\\lantern_across_time_30s_720p.mp4",
+  "finalSha256": "5c351c92fe21d005363ba58652ca81ccc04d9d48255c5e16f4a2ddcccb021b08"
+}
