@@ -2,7 +2,7 @@
 
 - 项目：G:\mycode\ai_video_studio\ep05_muse_glimmer
 - 日期：2026-12-20（CST）
-- 状态：**v2 Human Cut 为本期唯一交付版；Gemini 网页端 MCP 润色并审核 PASS；音色已按用户指正恢复频道既定参考声线并重混；本地全片解码/画面/音频 QA 通过；未上传任何平台。**
+- 状态：**v2 Human Cut 为本期唯一交付版；Gemini 网页端 MCP 润色并审核 PASS；音色已按用户指正恢复频道既定参考声线并重混；本地全片解码/画面/音频 QA 通过；已发布 YouTube 与 B站并核验公开。**
 - 主标题（无期号）：**32G显存硬开100万上下文：30B模型说装不下，结果自己装进去了**
 
 ## 0. 为什么重做：v1 被否决，流程被纠正
@@ -94,12 +94,14 @@
 
 ## 7. 发布状态
 
-- **未上传 YouTube/B站，未改频道已有内容。** 用户审查后再上传；发布时使用 05_export/ 中带 HumanCut_v2 的母版、封面、缩略图、SRT，delivery/ 中该版本文案与章节点（8 个）。
+- **已发布（2026-12-20）**：YouTube [https://youtu.be/a-ap738Q4lY](https://youtu.be/a-ap738Q4lY)（公开；video_id `a-ap738Q4lY`；RSS/oEmbed/watch 页核验公开；自定义 1280×720 缩略图已生效并目检；中文简体 SRT 已上传，Studio 视频元素列为“你提供的中文（简体）字幕”；标题/简介/章节/标签/AI 声明已填）。B站 [https://www.bilibili.com/video/BV1U8UxztEqF](https://www.bilibili.com/video/BV1U8UxztEqF)（`BV1U8UxztEqF`，aid 117818536238839；API state=0 开放浏览、时长325秒核验）。
+- **平台格式差异**：YouTube Studio 不允许简介出现尖括号，批准简介中 Q8_0 对照的 `> 32.0 GiB` 在发布时写成“大于 32.0 GiB”；语义和数据未变，description.txt/upload_metadata 已同步。B站用200字精简简介并保留 AI 声明、封面/标签/标题完整。
+- 发布证据：[delivery/publication_record_2026-12-20.json](delivery/publication_record_2026-12-20.json)。审核原始证据与 v2 脚本在 coldboot-lab 仓库 ep05_muse_glimmer_1m/ 本地 commit 更新；不 push。
 - 审核原始证据与 v2 脚本将随 coldboot-lab 仓库 ep05_muse_glimmer_1m/ 本地 commit 更新；不 push。
 - v1 的任何旧标题、旧封面、旧描述、旧母版均不代表当前交付内容；v2 的 Edge-TTS 初混音轨/脚本已移入 archive_rejected_edge_voice/，也不得交付。
 
 ## 8. 下一步（若用户要继续）
 
-1. 审阅 v2 成片与封面；若要求改任何实质口播/数据口径，先改 v2_segments.json 后重新送 Gemini 审核，再重新 TTS/渲染；不可绕过。
+1. 已发布版如需改实质口播/数据口径：先改 v2_segments.json 后重新送 Gemini 审核，再重做 TTS/渲染并更新平台文案；不可绕过。
 2. 如仅改节奏/音乐/字幕/封面排版，可在保持审核稿文字和数据口径不变的前提下本地重渲；若改声线/语速，应继续使用 channel_assets/host_voice_ref.wav + 既定本地 CosyVoice2 路线，不得再自选其他声线。
-3. 上传为人工动作；AI 声明与教材/来源脚注沿用 delivery/upload_metadata_ep05.json。
+3. 后续发布/更新属人工动作；AI 声明与来源脚注沿用 delivery/upload_metadata_ep05.json（YouTube 描述的 `>` 已按平台校验改为“大于”）。

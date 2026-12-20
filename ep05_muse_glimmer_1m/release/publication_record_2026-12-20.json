@@ -1,0 +1,54 @@
+{
+  "published_at_local": "2026-12-20T21:17:20+08:00",
+  "channel": {
+    "name": "冷启动实验室",
+    "youtube_handle": "@ColdBootLabCN",
+    "youtube_channel_id": "UCHygRNNYfEEvXfsojfOwiIw",
+    "bilibili_user": "冷启动实验室"
+  },
+  "title": "32G显存硬开100万上下文：30B模型说装不下，结果自己装进去了",
+  "master": {
+    "file": "05_export/EP05_MuseGlimmer_1M_HumanCut_v2_1080p30_Clean.mp4",
+    "bytes": 29998446,
+    "sha256": "73c074bec9f2f28b60e89e59d1fe298a2b6cc7e876605bd8675bf161e2276a9b",
+    "duration": "5:24.77",
+    "voice": "channel_assets/host_voice_ref.wav + local CosyVoice2-0.5B zero-shot"
+  },
+  "youtube": {
+    "video_id": "a-ap738Q4lY",
+    "url": "https://youtu.be/a-ap738Q4lY",
+    "watch_url": "https://www.youtube.com/watch?v=a-ap738Q4lY",
+    "visibility": "public",
+    "status": "verified_public",
+    "published_utc": "2026-12-20T13:17:20+00:00",
+    "title": "32G显存硬开100万上下文：30B模型说装不下，结果自己装进去了",
+    "description_normalized_for_platform": "Literal '>' in the approved description was replaced by '大于' to satisfy YouTube Studio validation; no factual wording changed.",
+    "subtitle": "Chinese (Simplified) uploaded from 05_export/EP05_MuseGlimmer_1M_HumanCut_v2_zh.srt; Studio video elements listed '你提供的中文（简体）字幕'",
+    "thumbnail_public": {
+      "url": "https://i.ytimg.com/vi/a-ap738Q4lY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "980e8178dc55d74054c653e73c1fd61ad1bba3803546c2f227e867cf83a4bc76",
+      "visual_check": "approved 32G/RXF4080 SUPER cover matches"
+    },
+    "chapters_present": true,
+    "checks": "版权未发现问题；社区准则未发现问题",
+    "playability": "OK",
+    "category": "People & Blogs",
+    "made_for_kids": false,
+    "ai_disclosure": "yes",
+    "paid_promotion": false
+  },
+  "bilibili": {
+    "bvid": "BV1U8UxztEqF",
+    "aid": 117818536238839,
+    "url": "https://www.bilibili.com/video/BV1U8UxztEqF",
+    "visibility": "开放浏览",
+    "status": "verified_public",
+    "pubdate": 1797768533,
+    "duration": 325,
+    "cover": "05_export/EP05_MuseGlimmer_1M_HumanCut_v2_Cover.jpg",
+    "short_description_sha_note": "concise 200-char Bilibili desc with AI disclosure; title/cover/tags final"
+  },
+  "local_only": true
+}
