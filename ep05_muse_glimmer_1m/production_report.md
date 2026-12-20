@@ -1,80 +1,101 @@
-# EP.05 制作报告与 QA 记录
+# EP.05 制作报告与 QA 记录（v2 Human Cut · 重做版）
 
-- 项目目录：`G:\mycode\ai_video_studio\ep05_muse_glimmer`
-- 完成日期：2026-12-20（CST）
-- 状态：**母版已通过技术/画面 QA，未上传任何平台**；发布元数据在 `delivery/`
-- 公开主标题（49 字符，无期号）：`32GB显卡硬塞30B + 100万上下文：Muse Glimmer 1.5实测，读一遍要26分钟`
+- 项目：G:\mycode\ai_video_studio\ep05_muse_glimmer
+- 日期：2026-12-20（CST）
+- 状态：**v2 Human Cut 为本期唯一交付版；Gemini 网页端 MCP 润色并审核 PASS；本地全片解码/画面/音频 QA 通过；未上传任何平台。**
+- 主标题（无期号）：**32G显存硬开100万上下文：30B模型说装不下，结果自己装进去了**
 
-## 1. 成片交付
+## 0. 为什么重做：v1 被否决，流程被纠正
 
-| 文件 | 大小 | SHA-256 |
+- 初版 v1（14 段静态信息卡 + 口播逐项报下载/编译时长、显存/速度数据）经用户审查明确否决：“全程 PPT？全程汇报工作？这是给人类观看的视频？” **v1 不再交付**；旧母版、封面和旧文案移入 archive_rejected_v1_ppt/（含旧 05_export、04_cards、04_clips、旧脚本/旧交付元数据），只作对照，不能上传。
+- 用户同时要求稿件必须经 Gemini 网页端 MCP 润色和审核。实际流程：先送润色 → 候选稿送审 → **第 1 轮 FAIL** → 逐项修复 10 个阻塞/硬伤 → 长请求复审超时无结果 → **精简复审 PASS** → 才进入配音/动画制作。原始请求、回复、回执全部保留在 delivery/gemini_review/；索引见该目录 README.md。
+- 重做原则：素材与画面负责展示数据，口播只负责故事、反差、悬念与落点。用户给的 materials/final/demo.mp4（31.32 s 真实部署命令重演；原部署未录屏）成为 S2 全幅主体；S1 端出真实 API 输出的身份矛盾与“32G 装不下”的赌注；S4 把等待与找回校验码做成高潮；S6 给出慢读档案员的真实使用画风。
+- 远程 TTS 机器已不可达（用户此前关机；探测 REMOTE_SSH_PORT_UNREACHABLE）。重做版没有重连远程，也没有向用户索要开机；TTS 改为本机 Edge-TTS，渲染与 QA 全离线完成。
+
+## 1. 交付物（05_export/，与 v2_human_cut/export 同哈希）
+
+| 文件 | 大小 B | SHA-256 |
 |---|---:|---|
-| `EP05_MuseGlimmer_1M_1080p30_Clean.mp4` | 20449360 B | `6b2dc6451d9fa568cafb9431fca4435645267c5c48ec02e6ba79052d7e53a67d` |
-| `EP05_MuseGlimmer_1M_Cover.jpg` | 336386 B | `3ab409ba94549428efe34df1692cdc7487777b245e359f10e510927d53c70ab2` |
-| `EP05_MuseGlimmer_1M_Thumbnail_1280x720.jpg` | 174865 B | `69aa0f5e96a85ecf3694e2c632e2064019210674709b91252906ff97342e2a9e` |
-| `EP05_MuseGlimmer_1M_QA.jpg` | 892265 B | `019a970400d425607d3e53fde523aa2d5e63612495579000730267271fa8a017` |
-| `EP05_MuseGlimmer_1M_zh.srt` | 7844 B | `eb459982f3ac1e0b54590036fc591d5ab624c3096a77515b88a7d2ecc058ea79` |
+| EP05_MuseGlimmer_1M_HumanCut_v2_1080p30_Clean.mp4 | 29,975,221 | 4819d298f52d7b7efc36e99c8b9bfad97faf7b9337f302170560931cd172c5f1 |
+| EP05_MuseGlimmer_1M_HumanCut_v2_Cover.jpg | 406,620 | 0f033179c46b8c3df67c6d9e84bd5a5754f42f5a3d3e5d479e85f68658effbda |
+| EP05_MuseGlimmer_1M_HumanCut_v2_Thumbnail_1280x720.jpg | 203,587 | 9f1570d28859196bfde2aa7efc032d53d2d3427f1cd7ce87a673bb4bb246417f |
+| EP05_MuseGlimmer_1M_HumanCut_v2_zh.srt | 8,370 | bb0e161aafcc27aa6dfa682327c5d48d8a6246716c3ace1d6fab9ad6b04caf96 |
+| EP05_MuseGlimmer_1M_HumanCut_v2_QA.jpg | 581,953 | 81cba43cc1eed9526345b5958a67f4cc396ae7be7331cf33b7c0d55730a34fd5 |
+| EP05_MuseGlimmer_1M_HumanCut_v2_manifest.json | 4,520 | 由 v2_manifest.py 生成（含上面哈希与场景时间线） |
 
-### ffprobe 技术核验（最终母版）
+发布元数据在 delivery/：title.txt、alt_titles.txt、description.txt、chapters.txt、tags.txt、pinned_comment.txt、upload_metadata_ep05.json；状态 v2_human_cut_ready_for_review_local_only_not_uploaded。
 
-- 容器：MP4（`mov,mp4,m4a,3gp,3g2,mj2`），`faststart` moov 前置
-- 视频：H.264 / `yuv420p` / **1920×1080** / `r_frame_rate=30/1` / **11,652 帧** / sample aspect 1:1
-- 时长：视频流 388.44 s；容器 388.45 s（**6:28.45**，规划口播+留白约 6.47 min）
-- 音频：AAC，96 kHz，mono，约 184 kbps；`volumedetect`：mean −15.6 dB，max 0.0 dB
-- 码率/体积：总约 421 kbps / **20,449,360 B**（约 19.5 MiB）。本片除终端重录段外为静态信息图/文字卡，故体积远小于生成式实拍素材；文字画面抽取检查清晰可读。
-- 音画时钟：14 段语音实测合计 382.10 s + 每段尾部留白 0.45 s × 14 = 6.30 s → 388.40 s；容器实际 388.45 s（AAC 末帧对齐）。
-- 说明：AAC 96 kHz mono 是沿用 EP.04 成片同一条 `loudnorm → aac` 管线的输出参数；源 TTS 为 22.05 kHz mono，不影响语音清晰度。
+## 2. 审核证据与 PASS 红线落实
 
-## 2. 声音（IndexTTS-2 / 频道参考声线）
+- 润色 task 001b65f8-c674-46a3-8cdc-408588ff13a7（Gemini 网页端 MCP 返回润色稿）。
+- 第 1 轮审核 task d8ae0943-087a-467c-a55f-4ddafd6a6de4 → **FAIL**。阻塞项与修复记录 06_fail_actions.md：
+  1) 96.85/96.90 一致率错放真实部署回执 → 仅 S3 脚注并标“部署记录参考口径，非本期独立评测”。
+  2) S4 “很快找回”不准确 → 改“一分半出头”；1M 等待明确写“五分钟，十分钟，二十分钟，一路熬过二十六分半”。
+  3) S5 “字数”与 tokens 口径错位 → “输入长度连两倍都不到”，图表标 prompt_tokens ×1.97。
+  4) 26:32 没标 Prefill → 全片/封面统一“Prefill 首字等待 26:32”；端到端统一 26:39。
+  5) GB/GiB 混用 → 预算用 GiB；13.3/6.7 GB 标明素材十进制约数；≈6.5 GiB 标明实测差额估算。
+  6) S7 无依据推断 → /props 的 modalities.vision=false 实测口径。
+  7) 日志/命令字面核验 → 仅用 demo.cast / needle-1m.log 实际出现过的字面。
+  8) 章节名过火 → S1 “模型说 32G 装不下”。
+  9) 封面过载 → 两组主要指标 92.4% / Prefill 26:32；去掉 1,029,453 tokens 与找回校验码小字，去掉“魔改”，统一 vGPU-32GB（识别 RTX 4080 SUPER）。封面中 30,281/32,760 MiB 仅作为 92.4% 的注释读数，不另立指标。
+  10) 标题采用审核认可主标题，备选留两条。
+- 第 2 轮长请求超时无结果（不得当 PASS）；最终精简复审 task 78174dd0-537c-4e8a-b865-ff7f3a12ae80 → **PASS**（约 90.8 s；观看欲 9.0 / 口播数据分工 9.2 / 事实准确 9.2 / 结构节奏 9.0；10 项闭合，无硬伤）。
+- PASS 红线落实核对：
+  · 动态：S2 终端素材全幅主体+回执动效；S3 52格→13/39→预算条/超支条；S4 真长卷/埋针/秒表/答案；S5 比例条/速度柱/账单；S6 聊天堆积/档案员/咖啡；S8 记忆↔时钟交换。非静态信息卡。
+  · 角标：S1 “真实 API 输出·界面为回执排版·文字未改”；S2 底栏长期“实机命令重演 / 原始素材 demo.mp4（部署后复录，原部署未录屏）”；S3 一致率脚注来源；原 demo.cast 与 needle-1m.log 未改。
+  · S3 补标 KV Heads=2；S4 26:32 仅作 Prefill/首字等待，端到端 26:39；TTS 未压速（+22% 央金，保留 beat 起停）；封面与主标题符合审核建议；无期号。
 
-- 远端合成使用频道参考音 `channel_assets/host_voice_ref.wav`；14 段全部成功，后台任务 exit 0。
-- 分段实测时长（秒）：seg01 34.77；seg02 25.20；seg03 30.58；seg04 26.05；seg05 27.94；seg06 27.76；seg07 29.88；seg08 27.92；seg09 18.16；seg10 24.62；seg11 29.10；seg12 25.45；seg13 27.58；seg14 27.08。
-- 此前 seg03 的 Q8 显存口径修正后重跑了整段及后续 TTS；最终音频与修正后 JSON 一致。
+## 3. 声音制作
 
-## 3. 时间线（最终母版）
+- 口播：本机 Edge-TTS，voice zh-CN-YunjianNeural，rate +22%；35 beats 逐条生成到 v2_human_cut/audio_beats/。首次 -4% 过慢已弃用重生成；v2_audio_durations.json 为 +22% 实测时长；纯语音共 294.91 s。
+- 绝对时间轴：各场 lead/tail（S1 .55/.55；S2 .45/.55；S3 .45/.55；S4 .45/.65；S5 .45/.65；S6 .45/.65；S7 .45/.65；S8 .55/1.7）+ beat pause_after（合计 20.10 s）→ 总长 324.762 s；v2_audio.py 将 35 段解码到 48 kHz mono 并按 timeline_raw 精确置入。
+- 口播电平：原始 MP3 峰值 0.6605；归一化峰值 0.93；voice RMS 0.0801。
+- 原创配乐（无外部采样）：numpy 程序化合成 96 BPM 的低音量氛围电子 bed，Dm–Bb–F–C 和弦 pad、低频 sub/heartbeat pulse、八分音符拨弦 arp、bar 起点微小高频 noise tick；首尾淡入/淡出。原始 bed peak 0.3005、RMS 0.0493；按 voice RMS 的约 0.17 倍（−15 dB）混合，并依 260 ms 平滑语音包络做最高 50% ducking（说话时约再低 6 dB）；混后 bed RMS ≈0.0089。
+- 混音：voice + bed 峰值 0.9357，未触顶；导出 48 kHz stereo 16-bit work/mix_full_48k_stereo.wav。母版 AAC 48 kHz 2ch 192 kb/s；volumedetect mean −21.9 dB，max −0.8 dB（单 speech+music；与旧版以人声为主不同，bed 有意压低）。
+- 未使用任何版权采样、生成音乐或远程 TTS。
 
-| # | id | 章节 | 起点 s | 语音 s | 含留白 s | 画面 |
-|---:|---|---|---:|---:|---:|---|
-| 1 | seg01 | 开场｜它说的两句话 | 0.00 | 34.77 | 35.22 | cold_open_probe |
-| 2 | seg02 | 机器与模型｜三十二 G 的硬约束 | 35.22 | 25.20 | 25.65 | machine_specs |
-| 3 | seg03 | 选型算账｜为什么不是 Q8 | 60.87 | 30.58 | 31.03 | q6_budget |
-| 4 | seg04 | 结构卖点｜一百万 KV 怎么塞进单卡 | 91.90 | 26.05 | 26.50 | hybrid_attention |
-| 5 | seg05 | 从零部署｜五十二分钟的下载 | 118.40 | 27.94 | 28.39 | download_build |
-| 6 | seg06 | 启动现场｜1,048,576 真的开了 | 146.79 | 27.76 | 28.21 | demo_replay |
-| 7 | seg07 | 推理暗坑｜默认 xhigh 有多贵 | 175.00 | 29.88 | 30.33 | smoke_effort |
-| 8 | seg08 | 长上下文针测试｜128K 档 | 205.33 | 27.92 | 28.37 | needle_128k |
-| 9 | seg09 | 长上下文针测试｜512K 档 | 233.70 | 18.16 | 18.61 | needle_512k |
-| 10 | seg10 | 长上下文针测试｜真 1M 档 | 252.31 | 24.62 | 25.07 | needle_1m |
-| 11 | seg11 | 代价曲线｜读得越久，写得越慢 | 277.38 | 29.10 | 29.55 | scaling_chart |
-| 12 | seg12 | 使用边界｜它到底适合干什么 | 306.93 | 25.45 | 25.90 | use_cases |
-| 13 | seg13 | 诚实边界｜没有验证的，不说过头 | 332.83 | 27.58 | 28.03 | limits_honesty |
-| 14 | seg14 | 收尾｜省下的显存，用时间还 | 360.86 | 27.08 | 27.53 | outro_callback |
+## 4. 画面制作与时间线（总长 324.766667 s，9743 帧）
 
-换算式章节点见 `delivery/chapters.txt`（00:00 / 00:35 / 01:00 / 01:31 / 01:58 / 02:26 / 02:54 / 03:25 / 03:53 / 04:12 / 04:37 / 05:06 / 05:32 / 06:00）。
+| 场 | 起始 s | 时长 s | beats | 画面要点 |
+|---|---:|---:|---:|---|
+| S1 冷开场｜模型说 32G 装不下 | 0.000 | 52.25 | b01–b06 | 引言→API 回执式对话逐字输出（Q1/A1、追问、Q2/A2 矛盾）→ 身份对照→Q3 大标题→警告回答逐字/描红→反转：“它已经住进去了”与实时 n_ctx/占用/92.4% 状态板 |
+| S2 硬塞进场｜用户素材主体 | 52.250 | 41.302 | b07–b10 | 全幅 1920×1010 素材窗+底部信息条；source_t 0.45 后播放，按内容 y_max 纵移（px 0→约45→约200）；顶部留白阶段显示部署回执 3 行（Q6_K 22.87 GB 52:00、mmproj 3.85 GB 08:44、sm_89/BUILD_OK）并 13.3 s 前淡出，不遮终端；素材结束→深色“问题来了”读数收束 |
+| S3 为什么没爆 | 93.552 | 45.108 | b11–b15 | 52 格燃红假设+显存“装不下”槽→13 全局（G 琥珀）/39 SWA（S 蓝）+2048 滑窗流动+KV Heads=2 与统计→KV FP16 13.3 GB vs q8_0 6.7 GB→预算堆叠条 Q6 21.3+KV 6.5+缓冲1.8 GiB vs 32.0上限与实测 30,281 MiB→Q8 27.6+6.5=34.1 GiB 红条越界→Q6 门票对照 |
+| S4 笨办法验货 | 138.660 | 57.124 | b16–b21 | health ok ≠ 真能干活→字符海+落针“大海捞针”→占位填充文长卷滚动，约 10% 深度高亮紫色灯塔校验码句，结尾问题；灌到结尾的流点→128K/512K 两档实时计数/计时卡→真 1M 大数字 1,029,453、回车、环形 26:32 秒表（5/10/15/20/26:32刻度，Prefill vs 端到端分开）→扫描线→GLIMMER-7741-DELTA / needle_found=True 大字+原始日志终端 |
+| S5 账单在后面 | 195.784 | 35.078 | b22–b25 | 耗时反转 26:32→token ×1.97 vs prefill ×3.01→decode 21.8/14.1/9.4 柱状与 10 tok/s 参考线→显存“省下来了”/时间“还回去了”最终账本与“26:32 ≈1,591.6 s；端到端 26:39≈1,598.6 s” |
+| S6 适合干什么 | 230.862 | 33.184 | b26–b29 | 开场“账明白了就知道怎么用”→聊天搭子反例（多轮修改现场示意，1–10 版，首字26:32与×10计数器，明确示意不冒充实测）→档案员：4 类资料飞入 LONG-CONTEXT READER、扫描线、通读进度、问题纸条、热茶蒸汽、答案纸落桌→离线/单次/重查不重聊三词收束 |
+| S7 没测的边界 | 264.046 | 37.336 | b30–b32 | “先别只鼓掌”引子→长文深度图：唯一已测针约10%，其他深度/多针/跨文档未测；找回校验码≠读懂百万字；→视觉：mmproj 已下载 3.85 GB 与未加载斜线眼、GET /props modalities.vision=false；跨轮缓存/功耗温度未测；模型自述 Meta AI/Muse Spark 仅实录 |
+| S8 收尾 | 301.382 | 23.380 | b33–b35 | 回放开头身份矛盾与 32G 赌注→“但有一句话它没说错：KV 缓存才是大头”绿勾→显存块→时间 26:32 交换→终卡“装得下，只是入场券。跑得完，才算数。”+品牌/配置/来源脚注 |
 
-## 4. 画面与字幕 QA
+- 渲染：v2_motion.py（PIL 1920×1080，逐帧 numpy/PIL），8 场并行 v2_render.py（libx264 fast CRF17、yuv420p、4 threads/进程）；原始每场耗时 39–120 s，总墙钟约 2 分钟。v2_finalize.py concat copy+音频 mux。
+- 期间修复：S1 状态条宽度溢出、S1 身份引文盒溢出；S3 装不下槽垂直文字越界及 ✓ 字体缺字（改 icon）；S4 1M 完成帧四舍五入使显示停在 26:31（改为 round → 26:32）；S4 结尾日志漏 return；S4 卡片高度/脚注溢出；S6 咖啡杯 alpha 参错、右栏短句碰撞；封面底部字溢出；**S2 初次渲染原始素材行 crop 为 1920×1010 导致 rawvideo 帧大小不匹配，仅 1175/1239 帧入编码**——已修为统一 1920×1080 画布并单独重渲 S2，随后重 concat/mux 并 ffprobe 确认 9743 帧全片。
+- 最终母版规格（ffprobe）：video h264 yuv420p 1920×1080，r/avg_frame_rate=30/1，nb_frames=9743，duration=324.766667 s，v bitrate≈536.6 kb/s；audio aac 48,000 Hz 2ch，192.99 kb/s，duration=324.762 s；容器 324.766667 s / 29,975,221 B / 总码率≈738 kb/s；全片 ffmpeg -v error -f null 解码 exit 0。
+- 之所以文件仅 ~30 MB：大部分是深色动态图形，仅 S2 约 31.8 秒真实终端素材及少量信息密集卡；画面清晰度经抽帧核验，非低质压缩。
+- 封面：v2_cover.py 新设计；主视觉 32G 显卡/硬开100万上下文 + 芯片 RTX 4080 SUPER 32GB vGPU + 模型原话红框与反转；两组主指标实测显存占用 92.4% / Prefill 首字等待 26:32；无期号、无旧版数据卡、无 1,029,453 tokens/找回校验码小字；1920×1080 与同源 1280×720 缩略图均目检。
+- 字幕：v2_srt.py 生成 98 条，UTF-8；按 beat 内中文标点（括号外）分段、短片段适当合并；每条时长按字数比例分配；校验编号连续、start<end、无重叠；最长 26 字符；最后 cue 321.662 s 落在视频结束前；属于脚本口径非 ASR 词级对齐。
 
-- 14 张主卡（或 HUD）在 1920×1080 设计画布渲染；逐张目检并修过 seg03 图例/长句溢出、seg05 等宽字体缺中文字形、seg07 对照标注碰撞与说明溢出、seg08 针标签盒宽、seg11 柱顶标签与右栏列宽/标注框。
-- `seg06 demo_replay`：素材 `materials/final/demo.mp4` 31.32 s，整段微加速 1.110× 至 27.76 s（+留白 28.21 s），置入 1120×792 终端窗，叠加透明 HUD（左：脚本/健康/n_ctx/显存/KV/槽位；右：显存仪表 30,281/32,760 MiB≈92.4%、余 2,479 MiB≈2.42 GiB）。已从最终母版 161.0 s、165.0 s 抽帧确认终端文字、HUD 与标注清晰无遮挡。
-- `EP05_MuseGlimmer_1M_QA.jpg`：改为全 14 段各取中点（start+0.55×duration）一帧，3×5 联系表；文件哈希已更新。已目检覆盖 seg01–seg14，无黑帧/缺段。
-- 封面 `EP05_MuseGlimmer_1M_Cover.jpg` 1920×1080 与派生缩略图 1280×720：大标题“32GB 显卡 / 硬塞 30B + 1M 上下文”，副标“Muse Glimmer 1.5 实测｜Q6_K + q8_0 KV 的极限账本”，数据条 30,281/32,760 MiB、1,029,453 tokens、26:32、9.4 tok/s；无期号。
-- 字幕：由各段 `sub_text` 生成，按中文标点（括号外）切分并限制合并长度，保留千分位逗号与括号内容；**106 条**，逐条解析校验编号连续、start<end、条间单调不重叠，最后一条结束 387.946 s 小于母版 388.44 s；最长单条 44 字符（多为含拉丁术语的整句），多数 ≤26–30 字符。
-- 字幕时间按每条字符数占该段 TTS 实测时长比例分配，并与段起点/留白对齐；**不是** ASR 强制对齐或逐词时间戳，标点停顿处可能有零点几秒级偏差。
+## 5. QA 记录
 
-## 5. 事实与来源
+- 逐场预览：v2_preview.py 对 S1–S8 共 100+ 时间点作联系表（work/previews/s1..s8_preview.jpg）；全分辨率抽检 S4 文档滚动多帧、S1 完成帧、S4 26:32/1,029,453 完成态、S6 档案员落答案态、S7/S8 全态；exposed issues 全部修复并重渲染/重抽检（见 §4）。
+- 最终母版抽帧：work/qa_final/ 下 36 帧（sheet_1..3）与 8 个关键完成态 check_sheet；导出 24 状态 EP05_MuseGlimmer_1M_HumanCut_v2_QA.jpg 并目检。确认：S1 完整警告句与状态读数可见；S2 真素材为全幅、receipts 不遮正文、底部来源条常驻；S3 KV Heads=2 与 GB/GiB 注记可读；S4 26:32/26:39与日志一致；S6 档案员答案“只给那一个结论”；S7 /props 行和未测块完整；S8 终卡/品牌无冲突、无字形缺字（移除 ✓ 改用绘制勾/叉图标）。
+- 文案口径 QA：delivery/title/description 无旧 v1 的“魔改/静态汇报”定位；关键词数据与 evidence 一致；明确说明 AI 声线、原创合成配乐、终端重演和真实 API/日志来源。
+- 声画：音频按 timeline_raw 与视频各场起点对齐，最大累计舍入偏差 ≤16 ms（<0.5 帧）；SRT 以同一 timeline_raw 生成。
 
-- 全部口播数值核对表见 `evidence/measured_results.json`；冲突与证据链见 `evidence/verification.md`。
-- 三个必须保留的口径：①old clean/VIDEO-MATERIALS “1M 未测”已过时，采用 final 日志+远程日志；②xhigh 的“早期 512 烧满无正文”与“低温复测能答完但 410 vs 151 tokens”都如实写；③架构/一致率/13.3→6.7GB 标注为部署记录或素材口径，不冒充实测。
-- 本期公开发布文案（`delivery/description.txt`）包含全部关键数据、诚实边界、时间轴、制作与 AI 声明。
+## 6. 事实口径与来源（保留）
 
-## 6. 远程机器与清理
+- 实测：vGPU-32GB 识别 RTX 4080 SUPER / 32,760 MiB；n_ctx=1,048,576；占用 30,281 MiB≈92.4%；三档 needle prompt_tokens/耗时/找回；mem 预算 KB 与读数；原始文件见 evidence/remote/ 与 measured_results.json / verification.md。
+- 来源区分：96.85/96.90、13 全局/39 SWA、KV heads=2、13.3→6.7 GB 来自部署记录/素材；30,281/32,760、三档 timings、状态码来自实际日志/API。GB/GiB 分开标注。
+- 诚实边界：只测一枚针约10%深度；其他位置/多针/多跳/跨文档未测；找回≠读懂；视觉未加载（ modalities.vision=false）；跨轮缓存/功耗/温度未测；模型自述仅供花絮，不作来源/可靠性证明。默认 xhigh 早期冒烟与低温复测 410 vs 151 tokens 保留在证据/简介，不在本片主线，不简化为“必失败”。
+- 旧素材冲突：早期 prep “1M未测”已被 final DEPLOY-LOG + 远程 needle-1m.log 证据覆盖；采用最终日志；旧清洁包保留 materials/ 并标注 outdated。
 
-- 现场证据：远程原始日志和 live JSON 已取回 `evidence/remote/`；本地素材包两份 zip 的副本在 `materials/archives/`。
-- 为 TTS 让显存曾暂停原 llama-server；完成 TTS 后已按原命令恢复，确认 PID 运行、`health` 返回 `{"status":"ok"}`、显存 30,281 MiB，并将恢复日志写到远端 `/tmp/ep05_restore_server.log`（不改原证据日志）。
-- 随后用户要求不用即关机；已回复“现在可以关机”，之后未再连接远程机器。脚本 `production/remote_tool.py`、`step1_tts_ep05.py` 只从 `REMOTE_PW` 环境变量读口令，源码/归档/文档均无口令。
+## 7. 发布状态
 
-## 7. 发布状态与下一步
+- **未上传 YouTube/B站，未改频道已有内容。** 用户审查后再上传；发布时使用 05_export/ 中带 HumanCut_v2 的母版、封面、缩略图、SRT，delivery/ 中该版本文案与章节点（8 个）。
+- 审核原始证据与 v2 脚本将随 coldboot-lab 仓库 ep05_muse_glimmer_1m/ 本地 commit 更新；不 push。
+- v1 的任何旧标题、旧封面、旧描述、旧母版均不代表当前交付内容。
 
-- **未上传 YouTube / B站，未修改频道线上视频、标题、缩略图或描述。** 前序 5 条视频及 5/5 自定义缩略图状态不受本期影响。
-- 如需上传：用 `05_export/EP05_MuseGlimmer_1M_1080p30_Clean.mp4` 作母版、`EP05_MuseGlimmer_1M_zh.srt` 作字幕、`EP05_MuseGlimmer_1M_Thumbnail_1280x720.jpg` 作自定义缩略图；文案与章节点取 `delivery/`。
-- 公开标题/封面去掉期号是遵照用户偏好；文件名、仓库归档目录与 QA 表保留 EP05 仅作编号。
+## 8. 下一步（若用户要继续）
+
+1. 审阅 v2 成片与封面；若要求改任何实质口播/数据口径，先改 v2_segments.json 后重新送 Gemini 审核，再重新 TTS/渲染；不可绕过。
+2. 如仅改节奏/音乐/字幕/封面排版，可在保持审核稿文字和数据口径不变的前提下本地重渲。
+3. 上传为人工动作；AI 声明与教材/来源脚注沿用 delivery/upload_metadata_ep05.json。

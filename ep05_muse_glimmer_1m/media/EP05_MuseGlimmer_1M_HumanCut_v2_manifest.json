@@ -1,0 +1,152 @@
+{
+  "project": "ep05_muse_glimmer",
+  "version": "v2_human_cut",
+  "status": "ready_for_review_local_only_not_uploaded",
+  "review_gate": "Gemini web MCP audit round 2 PASS; production followed PASS only",
+  "master": "EP05_MuseGlimmer_1M_HumanCut_v2_1080p30_Clean.mp4",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 9743,
+    "duration_s": 324.766667,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "container": "mp4 faststart"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bit_rate": "~192k",
+    "duration_s": 324.762,
+    "narration": "Edge-TTS zh-CN-YunjianNeural rate +22%, 35 beats",
+    "music": "original procedural numpy synthesis 96 BPM; low level, voice-ducked",
+    "mix_wav": "v2_human_cut/work/mix_full_48k_stereo.wav"
+  },
+  "deliverables": {
+    "EP05_MuseGlimmer_1M_HumanCut_v2_1080p30_Clean.mp4": {
+      "bytes": 29975221,
+      "sha256": "4819d298f52d7b7efc36e99c8b9bfad97faf7b9337f302170560931cd172c5f1"
+    },
+    "EP05_MuseGlimmer_1M_HumanCut_v2_Cover.jpg": {
+      "bytes": 406620,
+      "sha256": "0f033179c46b8c3df67c6d9e84bd5a5754f42f5a3d3e5d479e85f68658effbda"
+    },
+    "EP05_MuseGlimmer_1M_HumanCut_v2_QA.jpg": {
+      "bytes": 581953,
+      "sha256": "81cba43cc1eed9526345b5958a67f4cc396ae7be7331cf33b7c0d55730a34fd5"
+    },
+    "EP05_MuseGlimmer_1M_HumanCut_v2_Thumbnail_1280x720.jpg": {
+      "bytes": 203587,
+      "sha256": "9f1570d28859196bfde2aa7efc032d53d2d3427f1cd7ce87a673bb4bb246417f"
+    },
+    "EP05_MuseGlimmer_1M_HumanCut_v2_zh.srt": {
+      "bytes": 8370,
+      "sha256": "bb0e161aafcc27aa6dfa682327c5d48d8a6246716c3ace1d6fab9ad6b04caf96"
+    }
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 52.25,
+      "duration": 52.25,
+      "beats": 6
+    },
+    {
+      "scene": 2,
+      "start": 52.25,
+      "end": 93.552,
+      "duration": 41.302,
+      "beats": 4
+    },
+    {
+      "scene": 3,
+      "start": 93.552,
+      "end": 138.66,
+      "duration": 45.108,
+      "beats": 5
+    },
+    {
+      "scene": 4,
+      "start": 138.66,
+      "end": 195.784,
+      "duration": 57.124,
+      "beats": 6
+    },
+    {
+      "scene": 5,
+      "start": 195.784,
+      "end": 230.862,
+      "duration": 35.078,
+      "beats": 4
+    },
+    {
+      "scene": 6,
+      "start": 230.862,
+      "end": 264.046,
+      "duration": 33.184,
+      "beats": 4
+    },
+    {
+      "scene": 7,
+      "start": 264.046,
+      "end": 301.382,
+      "duration": 37.336,
+      "beats": 3
+    },
+    {
+      "scene": 8,
+      "start": 301.382,
+      "end": 324.762,
+      "duration": 23.38,
+      "beats": 3
+    }
+  ],
+  "subtitles": {
+    "file": "EP05_MuseGlimmer_1M_HumanCut_v2_zh.srt",
+    "cues": 98,
+    "method": "audited narration beats split at Chinese punctuation; durations proportional to characters within beat; not ASR word-level"
+  },
+  "cover": {
+    "headline": "32G 显卡 / 硬开 100 万上下文",
+    "metrics": [
+      "显存占用 92.4%",
+      "Prefill 首字等待 26:32"
+    ],
+    "episode_prefix": false,
+    "removed_small_stats": [
+      "1,029,453 tokens",
+      "找回校验码"
+    ],
+    "theme": "vGPU-32GB recognized RTX 4080 SUPER"
+  },
+  "facts": {
+    "model": "AtomicChat Muse Glimmer 1.5 30B Uncensored",
+    "quant": "Q6_K weights + q8_0 KV",
+    "gpu": "vGPU-32GB (RTX 4080 SUPER recognized) 32,760 MiB",
+    "n_ctx": 1048576,
+    "vram_used_mib": 30281,
+    "vram_pct": 92.4,
+    "prefill_wait_1m": "26:32 (1,591.6s)",
+    "end_to_end_1m": "26:39 (1,598.6s)",
+    "decode_1m_tok_s": 9.4,
+    "prompt_tokens_1m": 1029453,
+    "needle_depth": "approx 10% single needle",
+    "verification_code": "GLIMMER-7741-DELTA",
+    "vision_loaded": false
+  },
+  "provenance": {
+    "v1_rejected": "archive_rejected_v1_ppt/ (not a deliverable)",
+    "gemini_review": "delivery/gemini_review/ (polish + FAIL + fixes + PASS)",
+    "user_footage": "materials/final/demo.mp4 (31.32s deployment-after command re-enactment; used full-bleed S2)",
+    "raw_evidence": "evidence/remote/",
+    "scripts": "v2_human_cut/v2_*.py",
+    "delivery": "delivery/"
+  },
+  "upload": {
+    "status": "not uploaded; user to review/post",
+    "youtube_suggested_ai_disclosure": "AI synthesized narration + original procedural music + scripted motion graphics; reel is deployment-after re-enactment; API/terminal receipts real."
+  }
+}

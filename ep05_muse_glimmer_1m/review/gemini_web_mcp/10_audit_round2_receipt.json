@@ -1,0 +1,11 @@
+{
+  "task_id": "78174dd0-537c-4e8a-b865-ff7f3a12ae80",
+  "site": "gemini",
+  "status": "done",
+  "ok": true,
+  "createdAt": 1797760884818,
+  "finishedAt": 1797760975662,
+  "url": "https://gemini.google.com/app/db885d8bab8777e3",
+  "prompt_chars": 2843,
+  "response_chars": 304
+}

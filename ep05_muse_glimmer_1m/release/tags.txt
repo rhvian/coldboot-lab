@@ -1,1 +1,1 @@
-冷启动实验室, Muse Glimmer, Muse Glimmer 1.5, MuseGlimmer, 30B, 本地大模型, 本地部署, 长上下文, 100万上下文, 1M context, RTX 4080 SUPER, 32GB显存, vGPU, GPU实测, llama.cpp, GGUF, Q6_K, KV缓存, q8_0, 针测试, Needle测试, 大模型实测, AI实测
+冷启动实验室 Muse Glimmer Muse Glimmer 1.5 MuseGlimmer 30B 本地大模型 本地部署 长上下文 100万上下文 1M context RTX 4080 SUPER 32GB显存 vGPU GPU实测 llama.cpp GGUF Q6_K KV缓存 q8_0 针测试 Needle测试 大模型实测 AI实测 AI视频 真机实测
