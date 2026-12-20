@@ -37,7 +37,28 @@
     "category": "People & Blogs",
     "made_for_kids": false,
     "ai_disclosure": "yes",
-    "paid_promotion": false
+    "paid_promotion": false,
+    "description": null,
+    "public_description_chars": 1517,
+    "description_revision": {
+      "at": "2026-12-20T21:29:00+08:00",
+      "reason": "User pointed out internal production/QA notes ('成片与规格', EP05 archive note, demo.mp4/S2, version/review/voice implementation meta) had been mistakenly included in public YouTube description. Replaced with audience-facing copy; verified via public watch page.",
+      "removed_sections": [
+        "▍成片与规格",
+        "工程归档/EP05说明",
+        "S2素材文件名及部署后重演说明",
+        "人类向重做版/审核PASS/Gemini MCP/CosyVoice2/host_voice_ref 等内部制作流程",
+        "beats/审核稿时间窗等内部验收口径"
+      ],
+      "clean_sections": [
+        "开场钩子",
+        "▍本期实测",
+        "▍边界",
+        "▍声明",
+        "▍章节",
+        "频道署名与标签"
+      ]
+    }
   },
   "bilibili": {
     "bvid": "BV1U8UxztEqF",
@@ -48,7 +69,9 @@
     "pubdate": 1797768533,
     "duration": 325,
     "cover": "05_export/EP05_MuseGlimmer_1M_HumanCut_v2_Cover.jpg",
-    "short_description_sha_note": "concise 200-char Bilibili desc with AI disclosure; title/cover/tags final"
+    "short_description_sha_note": "concise 200-char Bilibili desc with AI disclosure; title/cover/tags final",
+    "public_description_chars": 200,
+    "description_note": "B站公开简介自发布起即为200字观众向精简版，无成片规格/EP05/素材文件名/审核或声线实现等内部说明（2026-12-20 21:30 从公开 API 复核）。"
   },
   "local_only": true
 }

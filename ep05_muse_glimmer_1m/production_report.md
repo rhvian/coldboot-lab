@@ -96,6 +96,7 @@
 
 - **已发布（2026-12-20）**：YouTube [https://youtu.be/a-ap738Q4lY](https://youtu.be/a-ap738Q4lY)（公开；video_id `a-ap738Q4lY`；RSS/oEmbed/watch 页核验公开；自定义 1280×720 缩略图已生效并目检；中文简体 SRT 已上传，Studio 视频元素列为“你提供的中文（简体）字幕”；标题/简介/章节/标签/AI 声明已填）。B站 [https://www.bilibili.com/video/BV1U8UxztEqF](https://www.bilibili.com/video/BV1U8UxztEqF)（`BV1U8UxztEqF`，aid 117818536238839；API state=0 开放浏览、时长325秒核验）。
 - **平台格式差异**：YouTube Studio 不允许简介出现尖括号，批准简介中 Q8_0 对照的 `> 32.0 GiB` 在发布时写成“大于 32.0 GiB”；语义和数据未变，description.txt/upload_metadata 已同步。B站用200字精简简介并保留 AI 声明、封面/标签/标题完整。
+- **简介更正（2026-12-20 晚，用户反馈后）**：首次发布误将内部交付说明（含“成片与规格”、期号/工程归档说明、素材文件名 demo.mp4/S2、重做版/审核/声线实现与 TTS 路径等制作元数据）整段作为 YouTube 公开简介。用户指出后已从公开 YouTube 简介移除，替换为 1517 字纯观众向文案（开场钩子、本期实测数据、边界、AI 声明、8 章章节、频道署名与标签），并同步 delivery/description.txt、upload_metadata_ep05.json 与 v2_delivery.py。内部制作/验收记录只保留在内部报告和归档文档中，不进公开简介；B站公开简介为 200 字公开版，不含上述内部规格。已从公网 watch 页复核新简介生效（1517 字符）。
 - 发布证据：[delivery/publication_record_2026-12-20.json](delivery/publication_record_2026-12-20.json)。审核原始证据与 v2 脚本在 coldboot-lab 仓库 ep05_muse_glimmer_1m/ 本地 commit 更新；不 push。
 - 审核原始证据与 v2 脚本将随 coldboot-lab 仓库 ep05_muse_glimmer_1m/ 本地 commit 更新；不 push。
 - v1 的任何旧标题、旧封面、旧描述、旧母版均不代表当前交付内容；v2 的 Edge-TTS 初混音轨/脚本已移入 archive_rejected_edge_voice/，也不得交付。
