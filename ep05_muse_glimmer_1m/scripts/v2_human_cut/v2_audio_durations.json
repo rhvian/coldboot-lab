@@ -1,11 +1,14 @@
 {
-  "voice": "zh-CN-YunjianNeural",
-  "rate": "+22%",
+  "voice": "CosyVoice2-0.5B zero-shot (established channel reference: channel_assets/host_voice_ref.wav)",
+  "rate": "speed=1.10; per-beat pitch-preserving fit to audited windows (atempo 0.743-1.250)",
+  "reference": "channel_assets/host_voice_ref.wav (sha256 78547901db2c042824c27739e217fcad1fc88d542bedf816a1603202c73051be, 6.05s)",
   "rows": [
     {
       "id": "b01",
       "scene": 1,
+      "raw_cosy_s": 1.98,
       "duration": 2.664,
+      "tempo": 0.7432,
       "pause_after": 0.45,
       "chars": 12,
       "chars_per_s": 4.5
@@ -13,7 +16,9 @@
     {
       "id": "b02",
       "scene": 1,
+      "raw_cosy_s": 6.8,
       "duration": 6.936,
+      "tempo": 0.9804,
       "pause_after": 0.35,
       "chars": 45,
       "chars_per_s": 6.49
@@ -21,7 +26,9 @@
     {
       "id": "b03",
       "scene": 1,
+      "raw_cosy_s": 6.98,
       "duration": 6.912,
+      "tempo": 1.0098,
       "pause_after": 0.55,
       "chars": 61,
       "chars_per_s": 8.83
@@ -29,7 +36,9 @@
     {
       "id": "b04",
       "scene": 1,
+      "raw_cosy_s": 10.3,
       "duration": 11.76,
+      "tempo": 0.8759,
       "pause_after": 0.45,
       "chars": 67,
       "chars_per_s": 5.7
@@ -37,7 +46,9 @@
     {
       "id": "b05",
       "scene": 1,
+      "raw_cosy_s": 8.14,
       "duration": 9.792,
+      "tempo": 0.8313,
       "pause_after": 0.55,
       "chars": 59,
       "chars_per_s": 6.03
@@ -45,7 +56,9 @@
     {
       "id": "b06",
       "scene": 1,
+      "raw_cosy_s": 11.26,
       "duration": 9.936,
+      "tempo": 1.1333,
       "pause_after": 0.8,
       "chars": 58,
       "chars_per_s": 5.84
@@ -53,7 +66,9 @@
     {
       "id": "b07",
       "scene": 2,
+      "raw_cosy_s": 9.4,
       "duration": 10.584,
+      "tempo": 0.8881,
       "pause_after": 0.35,
       "chars": 61,
       "chars_per_s": 5.76
@@ -61,7 +76,9 @@
     {
       "id": "b08",
       "scene": 2,
+      "raw_cosy_s": 10.68,
       "duration": 9.192,
+      "tempo": 1.1619,
       "pause_after": 0.45,
       "chars": 53,
       "chars_per_s": 5.77
@@ -69,7 +86,9 @@
     {
       "id": "b09",
       "scene": 2,
+      "raw_cosy_s": 9.72,
       "duration": 11.472,
+      "tempo": 0.8473,
       "pause_after": 0.45,
       "chars": 67,
       "chars_per_s": 5.84
@@ -77,7 +96,9 @@
     {
       "id": "b10",
       "scene": 2,
+      "raw_cosy_s": 6.6,
       "duration": 7.104,
+      "tempo": 0.9291,
       "pause_after": 0.7,
       "chars": 39,
       "chars_per_s": 5.49
@@ -85,7 +106,9 @@
     {
       "id": "b11",
       "scene": 3,
+      "raw_cosy_s": 2.54,
       "duration": 2.64,
+      "tempo": 0.9621,
       "pause_after": 0.4,
       "chars": 13,
       "chars_per_s": 4.92
@@ -93,7 +116,9 @@
     {
       "id": "b12",
       "scene": 3,
+      "raw_cosy_s": 6.6,
       "duration": 6.84,
+      "tempo": 0.9649,
       "pause_after": 0.4,
       "chars": 39,
       "chars_per_s": 5.7
@@ -101,7 +126,9 @@
     {
       "id": "b13",
       "scene": 3,
+      "raw_cosy_s": 7.74,
       "duration": 9.312,
+      "tempo": 0.8312,
       "pause_after": 0.45,
       "chars": 51,
       "chars_per_s": 5.48
@@ -109,7 +136,9 @@
     {
       "id": "b14",
       "scene": 3,
+      "raw_cosy_s": 9.48,
       "duration": 11.304,
+      "tempo": 0.8386,
       "pause_after": 0.4,
       "chars": 61,
       "chars_per_s": 5.4
@@ -117,7 +146,9 @@
     {
       "id": "b15",
       "scene": 3,
+      "raw_cosy_s": 10.8,
       "duration": 11.712,
+      "tempo": 0.9221,
       "pause_after": 0.65,
       "chars": 65,
       "chars_per_s": 5.55
@@ -125,7 +156,9 @@
     {
       "id": "b16",
       "scene": 4,
+      "raw_cosy_s": 6.02,
       "duration": 7.8,
+      "tempo": 0.7718,
       "pause_after": 0.35,
       "chars": 40,
       "chars_per_s": 5.13
@@ -133,7 +166,9 @@
     {
       "id": "b17",
       "scene": 4,
+      "raw_cosy_s": 4.02,
       "duration": 4.104,
+      "tempo": 0.9795,
       "pause_after": 0.5,
       "chars": 22,
       "chars_per_s": 5.36
@@ -141,7 +176,9 @@
     {
       "id": "b18",
       "scene": 4,
+      "raw_cosy_s": 15.9,
       "duration": 12.72,
+      "tempo": 1.25,
       "pause_after": 0.55,
       "chars": 79,
       "chars_per_s": 6.21
@@ -149,7 +186,9 @@
     {
       "id": "b19",
       "scene": 4,
+      "raw_cosy_s": 9.16,
       "duration": 8.928,
+      "tempo": 1.026,
       "pause_after": 0.55,
       "chars": 54,
       "chars_per_s": 6.05
@@ -157,7 +196,9 @@
     {
       "id": "b20",
       "scene": 4,
+      "raw_cosy_s": 11.26,
       "duration": 12.12,
+      "tempo": 0.929,
       "pause_after": 1.05,
       "chars": 60,
       "chars_per_s": 4.95
@@ -165,7 +206,9 @@
     {
       "id": "b21",
       "scene": 4,
+      "raw_cosy_s": 8.1,
       "duration": 6.552,
+      "tempo": 1.2363,
       "pause_after": 0.8,
       "chars": 42,
       "chars_per_s": 6.41
@@ -173,7 +216,9 @@
     {
       "id": "b22",
       "scene": 5,
+      "raw_cosy_s": 4.82,
       "duration": 4.32,
+      "tempo": 1.1157,
       "pause_after": 0.4,
       "chars": 23,
       "chars_per_s": 5.32
@@ -181,7 +226,9 @@
     {
       "id": "b23",
       "scene": 5,
+      "raw_cosy_s": 6.8,
       "duration": 6.72,
+      "tempo": 1.0119,
       "pause_after": 0.5,
       "chars": 39,
       "chars_per_s": 5.8
@@ -189,7 +236,9 @@
     {
       "id": "b24",
       "scene": 5,
+      "raw_cosy_s": 9.84,
       "duration": 9.432,
+      "tempo": 1.0433,
       "pause_after": 0.55,
       "chars": 59,
       "chars_per_s": 6.26
@@ -197,7 +246,9 @@
     {
       "id": "b25",
       "scene": 5,
+      "raw_cosy_s": 11.44,
       "duration": 11.256,
+      "tempo": 1.0163,
       "pause_after": 0.8,
       "chars": 66,
       "chars_per_s": 5.86
@@ -205,7 +256,9 @@
     {
       "id": "b26",
       "scene": 6,
+      "raw_cosy_s": 2.58,
       "duration": 3.048,
+      "tempo": 0.8465,
       "pause_after": 0.4,
       "chars": 15,
       "chars_per_s": 4.92
@@ -213,7 +266,9 @@
     {
       "id": "b27",
       "scene": 6,
+      "raw_cosy_s": 10.28,
       "duration": 9.456,
+      "tempo": 1.0871,
       "pause_after": 0.55,
       "chars": 54,
       "chars_per_s": 5.71
@@ -221,7 +276,9 @@
     {
       "id": "b28",
       "scene": 6,
+      "raw_cosy_s": 10.98,
       "duration": 12.528,
+      "tempo": 0.8764,
       "pause_after": 0.55,
       "chars": 72,
       "chars_per_s": 5.75
@@ -229,7 +286,9 @@
     {
       "id": "b29",
       "scene": 6,
+      "raw_cosy_s": 4.32,
       "duration": 4.752,
+      "tempo": 0.9091,
       "pause_after": 0.8,
       "chars": 24,
       "chars_per_s": 5.05
@@ -237,7 +296,9 @@
     {
       "id": "b30",
       "scene": 7,
+      "raw_cosy_s": 3.62,
       "duration": 3.192,
+      "tempo": 1.1341,
       "pause_after": 0.4,
       "chars": 15,
       "chars_per_s": 4.7
@@ -245,7 +306,9 @@
     {
       "id": "b31",
       "scene": 7,
+      "raw_cosy_s": 15.18,
       "duration": 15.624,
+      "tempo": 0.9716,
       "pause_after": 0.5,
       "chars": 89,
       "chars_per_s": 5.7
@@ -253,7 +316,9 @@
     {
       "id": "b32",
       "scene": 7,
+      "raw_cosy_s": 15.06,
       "duration": 15.72,
+      "tempo": 0.958,
       "pause_after": 0.8,
       "chars": 102,
       "chars_per_s": 6.49
@@ -261,7 +326,9 @@
     {
       "id": "b33",
       "scene": 8,
+      "raw_cosy_s": 2.54,
       "duration": 3.408,
+      "tempo": 0.7453,
       "pause_after": 0.5,
       "chars": 16,
       "chars_per_s": 4.69
@@ -269,7 +336,9 @@
     {
       "id": "b34",
       "scene": 8,
+      "raw_cosy_s": 9.48,
       "duration": 11.136,
+      "tempo": 0.8513,
       "pause_after": 0.75,
       "chars": 67,
       "chars_per_s": 6.02
@@ -277,11 +346,15 @@
     {
       "id": "b35",
       "scene": 8,
+      "raw_cosy_s": 3.08,
       "duration": 3.936,
+      "tempo": 0.7825,
       "pause_after": 1.4,
       "chars": 18,
       "chars_per_s": 4.57
     }
   ],
-  "total_voice_s": 294.912
+  "total_raw_cosy_s": 283.5,
+  "total_voice_s": 294.912,
+  "note": "Fitted durations equal audited beat windows; timeline/pause/visual timing unchanged."
 }

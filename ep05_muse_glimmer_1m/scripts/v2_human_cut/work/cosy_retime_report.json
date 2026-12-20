@@ -1,0 +1,247 @@
+[
+  {
+    "id": "b01",
+    "raw_s": 1.98,
+    "target_s": 2.664,
+    "tempo": 0.7432,
+    "fitted_s": 2.664
+  },
+  {
+    "id": "b02",
+    "raw_s": 6.8,
+    "target_s": 6.936,
+    "tempo": 0.9804,
+    "fitted_s": 6.936
+  },
+  {
+    "id": "b03",
+    "raw_s": 6.98,
+    "target_s": 6.912,
+    "tempo": 1.0098,
+    "fitted_s": 6.912
+  },
+  {
+    "id": "b04",
+    "raw_s": 10.3,
+    "target_s": 11.76,
+    "tempo": 0.8759,
+    "fitted_s": 11.76
+  },
+  {
+    "id": "b05",
+    "raw_s": 8.14,
+    "target_s": 9.792,
+    "tempo": 0.8313,
+    "fitted_s": 9.792
+  },
+  {
+    "id": "b06",
+    "raw_s": 11.26,
+    "target_s": 9.936,
+    "tempo": 1.1333,
+    "fitted_s": 9.936
+  },
+  {
+    "id": "b07",
+    "raw_s": 9.4,
+    "target_s": 10.584,
+    "tempo": 0.8881,
+    "fitted_s": 10.584
+  },
+  {
+    "id": "b08",
+    "raw_s": 10.68,
+    "target_s": 9.192,
+    "tempo": 1.1619,
+    "fitted_s": 9.192
+  },
+  {
+    "id": "b09",
+    "raw_s": 9.72,
+    "target_s": 11.472,
+    "tempo": 0.8473,
+    "fitted_s": 11.472
+  },
+  {
+    "id": "b10",
+    "raw_s": 6.6,
+    "target_s": 7.104,
+    "tempo": 0.9291,
+    "fitted_s": 7.104
+  },
+  {
+    "id": "b11",
+    "raw_s": 2.54,
+    "target_s": 2.64,
+    "tempo": 0.9621,
+    "fitted_s": 2.64
+  },
+  {
+    "id": "b12",
+    "raw_s": 6.6,
+    "target_s": 6.84,
+    "tempo": 0.9649,
+    "fitted_s": 6.84
+  },
+  {
+    "id": "b13",
+    "raw_s": 7.74,
+    "target_s": 9.312,
+    "tempo": 0.8312,
+    "fitted_s": 9.312
+  },
+  {
+    "id": "b14",
+    "raw_s": 9.48,
+    "target_s": 11.304,
+    "tempo": 0.8386,
+    "fitted_s": 11.304
+  },
+  {
+    "id": "b15",
+    "raw_s": 10.8,
+    "target_s": 11.712,
+    "tempo": 0.9221,
+    "fitted_s": 11.712
+  },
+  {
+    "id": "b16",
+    "raw_s": 6.02,
+    "target_s": 7.8,
+    "tempo": 0.7718,
+    "fitted_s": 7.8
+  },
+  {
+    "id": "b17",
+    "raw_s": 4.02,
+    "target_s": 4.104,
+    "tempo": 0.9795,
+    "fitted_s": 4.104
+  },
+  {
+    "id": "b18",
+    "raw_s": 15.9,
+    "target_s": 12.72,
+    "tempo": 1.25,
+    "fitted_s": 12.72
+  },
+  {
+    "id": "b19",
+    "raw_s": 9.16,
+    "target_s": 8.928,
+    "tempo": 1.026,
+    "fitted_s": 8.928
+  },
+  {
+    "id": "b20",
+    "raw_s": 11.26,
+    "target_s": 12.12,
+    "tempo": 0.929,
+    "fitted_s": 12.12
+  },
+  {
+    "id": "b21",
+    "raw_s": 8.1,
+    "target_s": 6.552,
+    "tempo": 1.2363,
+    "fitted_s": 6.552
+  },
+  {
+    "id": "b22",
+    "raw_s": 4.82,
+    "target_s": 4.32,
+    "tempo": 1.1157,
+    "fitted_s": 4.32
+  },
+  {
+    "id": "b23",
+    "raw_s": 6.8,
+    "target_s": 6.72,
+    "tempo": 1.0119,
+    "fitted_s": 6.72
+  },
+  {
+    "id": "b24",
+    "raw_s": 9.84,
+    "target_s": 9.432,
+    "tempo": 1.0433,
+    "fitted_s": 9.432
+  },
+  {
+    "id": "b25",
+    "raw_s": 11.44,
+    "target_s": 11.256,
+    "tempo": 1.0163,
+    "fitted_s": 11.256
+  },
+  {
+    "id": "b26",
+    "raw_s": 2.58,
+    "target_s": 3.048,
+    "tempo": 0.8465,
+    "fitted_s": 3.048
+  },
+  {
+    "id": "b27",
+    "raw_s": 10.28,
+    "target_s": 9.456,
+    "tempo": 1.0871,
+    "fitted_s": 9.456
+  },
+  {
+    "id": "b28",
+    "raw_s": 10.98,
+    "target_s": 12.528,
+    "tempo": 0.8764,
+    "fitted_s": 12.528
+  },
+  {
+    "id": "b29",
+    "raw_s": 4.32,
+    "target_s": 4.752,
+    "tempo": 0.9091,
+    "fitted_s": 4.752
+  },
+  {
+    "id": "b30",
+    "raw_s": 3.62,
+    "target_s": 3.192,
+    "tempo": 1.1341,
+    "fitted_s": 3.192
+  },
+  {
+    "id": "b31",
+    "raw_s": 15.18,
+    "target_s": 15.624,
+    "tempo": 0.9716,
+    "fitted_s": 15.624
+  },
+  {
+    "id": "b32",
+    "raw_s": 15.06,
+    "target_s": 15.72,
+    "tempo": 0.958,
+    "fitted_s": 15.72
+  },
+  {
+    "id": "b33",
+    "raw_s": 2.54,
+    "target_s": 3.408,
+    "tempo": 0.7453,
+    "fitted_s": 3.408
+  },
+  {
+    "id": "b34",
+    "raw_s": 9.48,
+    "target_s": 11.136,
+    "tempo": 0.8513,
+    "fitted_s": 11.136
+  },
+  {
+    "id": "b35",
+    "raw_s": 3.08,
+    "target_s": 3.936,
+    "tempo": 0.7825,
+    "fitted_s": 3.936
+  }
+]

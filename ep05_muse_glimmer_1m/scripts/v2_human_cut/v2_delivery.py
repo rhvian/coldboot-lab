@@ -57,7 +57,7 @@ desc="""32G 显存硬开 100 万上下文：模型说装不下，结果自己住
 · 结论只对应本次单槽位 32GB vGPU、Q6_K 权重 + q8_0 KV、llama.cpp 环境。默认 xhigh 冒烟/复测与 low 的对照仍在证据包中保留，本片没有把它简化成“必失败”。
 
 ▍制作与声明
-· 人类向重做版（v2 Human Cut）：口播为 Gemini 网页端 MCP 润色后、经同端审核 PASS 的最终逐字稿；口播由本机 Edge-TTS 合成（zh-CN-YunjianNeural，AI 旁白，不是真人录音）。
+· 人类向重做版（v2 Human Cut）：口播为 Gemini 网页端 MCP 润色后、经同端审核 PASS 的最终逐字稿；声线使用频道既定参考 channel_assets/host_voice_ref.wav（6.05 s），由本机 CosyVoice2-0.5B zero-shot 合成（AI 旁白，不是真人录音；远程 TTS 机已关机，全程未重连）。35 beats 生成后逐条做保持音高的轻微节奏适配，对齐回审核稿原定时间窗，不改字句。
 · 原创低音量程序化合成氛围底乐（脚本合成、非采样），随配音做 ducking；动效由 PIL/ffmpeg 脚本生成；无生成式实拍视频。
 · 章节：
 """+"\n".join(chapters)+"""
@@ -69,7 +69,8 @@ pinned="""开场那两句“我是 Meta AI / 不是，我是 Muse Spark”只是
 留两个问题：如果只能二选一，你愿意等 26 分半读 100 万 token 再拿一个答案，还是 128K 档 91 秒先解决眼前问题？另外，这期只测了约 10% 深处的一根针，中段、多针、跨文档、带图能力都没测——你最想让下一期先补哪一个？"""
 meta={
  "status":"v2_human_cut_ready_for_review_local_only_not_uploaded",
- "version":"v2_human_cut",
+ "version":"v2_human_cut (voice corrected: established channel reference)",
+ "voice_revision":"Replaced premature Edge-TTS draft audio with established channel reference voice via local CosyVoice2-0.5B; video frames unchanged; master remuxed.",
  "production_date":"2026-12-20",
  "episode_key":"ep05_muse_glimmer",
  "supersedes":"v1 flat data-card cut (rejected after user review; not a deliverable; preserved only under archive_rejected_v1_ppt/)",
@@ -95,7 +96,7 @@ meta={
    "audience":"not made for kids",
    "language":"zh-Hans",
    "visibility_recommendation":"review then public",
-   "ai_disclosure":"是：AI合成口播（本机 Edge-TTS zh-CN-YunjianNeural）+ 原创程序化合成低音量氛围底乐；动态图形由脚本生成（PIL/ffmpeg）。开场为真实 API 输出·界面为回执排版重演；S2为真实部署命令的部署后重演素材 demo.mp4（原部署未录屏）；其余为真实日志/回执驱动动效。"
+   "ai_disclosure":"是：AI合成口播（频道既定参考声线 channel_assets/host_voice_ref.wav，经本机 CosyVoice2-0.5B zero-shot 合成）+ 原创程序化合成低音量氛围底乐；动态图形由脚本生成（PIL/ffmpeg）。开场为真实 API 输出·界面为回执排版重演；S2为真实部署命令的部署后重演素材 demo.mp4（原部署未录屏）；其余为真实日志/回执驱动动效。"
  },
  "human_cut_changes":[
    "Final narration is Gemini web MCP polished V2/V4 script, not the rejected first draft; 35 beats / 8 scenes; no on-screen episode prefix.",
@@ -118,14 +119,14 @@ meta={
    "gemini_transcript":"delivery/gemini_review/"
  },
  "production_pipeline":{
-   "narration":"local Edge-TTS zh-CN-YunjianNeural rate +22%, 35 beats, 294.91s speech, 20.10s in-beat pauses, 9.75s scene lead/tail -> 324.762s",
+   "narration":"established channel voice via local CosyVoice2-0.5B zero-shot with channel_assets/host_voice_ref.wav; speed=1.10; 35 beats fitted pitch-preserving to audited beat windows; speech windows 294.91s, in-beat pauses 20.10s, scene lead/tail 9.75s -> 324.762s",
    "music":"original procedural numpy synthesis at 96 BPM (pads, sub/kick pulse, pluck arpeggio, ticks), ~-19 dB under normalized voice with ~0.5 ducking during speech; no samples/licensed tracks",
    "video":"v2_motion.py PIL rendered 9743 frames at 1920x1080, per-scene libx264 CRF17 preset fast, concat copy + AAC192k mux",
    "subtitle":"98 beat-proportional Chinese cues from audited narration; not ASR word-level alignment",
    "reproduce":"v2_human_cut/README.md"
  },
  "notes":[
-   "v1 in 05_export was rejected by the user and moved to archive_rejected_v1_ppt/; not to be uploaded.",
+   "v1 in 05_export was rejected by the user and moved to archive_rejected_v1_ppt/; not to be uploaded.","A preliminary v2 render used an unauthorized Edge-TTS voice and was rejected by the user; it is preserved only under archive_rejected_edge_voice/ and superseded by the established-voice master now in 05_export/.",
    "No upload to YouTube or Bilibili has been performed.",
    "Rejected v1 title/description/cover are retained only in archive_rejected_v1_ppt/delivery_v1 for forensic comparison.",
    "An earlier verification draft called 26:32 'first-token wait' and separately 26:39 end-to-end; this is preserved in v2 and numeric units mark GB/GiB as sourced.",

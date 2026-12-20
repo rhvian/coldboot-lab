@@ -36,12 +36,13 @@ for f in sorted(CANON.iterdir()):
         files[f.name]={"bytes":f.stat().st_size,"sha256":sha(f)}
 man={
  "project":"ep05_muse_glimmer",
- "version":"v2_human_cut",
+ "version":"v2_human_cut (voice corrected: established channel reference)",
+ "voice_revision":"Edge-TTS draft rejected; audio re-synthesized with established channel reference voice, picture unchanged",
  "status":"ready_for_review_local_only_not_uploaded",
  "review_gate":"Gemini web MCP audit round 2 PASS; production followed PASS only",
  "master":"EP05_MuseGlimmer_1M_HumanCut_v2_1080p30_Clean.mp4",
  "video":{"width":1920,"height":1080,"fps":30,"frames":9743,"duration_s":324.766667,"codec":"h264","pix_fmt":"yuv420p","container":"mp4 faststart"},
- "audio":{"codec":"aac","sample_rate":48000,"channels":2,"bit_rate":"~192k","duration_s":324.762,"narration":"Edge-TTS zh-CN-YunjianNeural rate +22%, 35 beats","music":"original procedural numpy synthesis 96 BPM; low level, voice-ducked","mix_wav":"v2_human_cut/work/mix_full_48k_stereo.wav"},
+ "audio":{"codec":"aac","sample_rate":48000,"channels":2,"bit_rate":"~192k","duration_s":324.762,"narration":"established channel voice via local CosyVoice2-0.5B zero-shot, reference channel_assets/host_voice_ref.wav; 35 beats fitted to audited beat windows","music":"original procedural numpy synthesis 96 BPM; low level, voice-ducked","mix_wav":"v2_human_cut/work/mix_full_48k_stereo.wav"},
  "deliverables":files,
  "scenes":[{"scene":s["scene"],"start":s["start"],"end":s["end"],"duration":s["duration"],"beats":len(s["beats"])} for s in TL["timeline"]],
  "subtitles":{"file":"EP05_MuseGlimmer_1M_HumanCut_v2_zh.srt","cues":98,"method":"audited narration beats split at Chinese punctuation; durations proportional to characters within beat; not ASR word-level"},

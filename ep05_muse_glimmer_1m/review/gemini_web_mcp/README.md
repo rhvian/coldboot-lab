@@ -20,7 +20,7 @@ PASS 原文见 10_audit_round2_PASS.md，回执见 10_audit_round2_receipt.json�
 | 4. 逐项修复 10 个阻塞/硬伤，改出 v4 | — | 全部闭合计划 | 05_script_v4_after_audit.md / 06_fail_actions.md |
 | 5. 复审尝试（长请求） | 6b51593a-…、1c5dfcd5-… | 客户端等待约 420 s 超时，**没有拿到审核结果**（非 PASS、非 FAIL） | 请求存档 07_audit_round2_prompt.txt；未产生可用结论 |
 | 6. 精简复审重试 | 78174dd0-537c-4e8a-b865-ff7f3a12ae80 | **PASS**（约 90.8 s） | 09_audit_round2_short_prompt.txt / 10_audit_round2_PASS.md / 10_audit_round2_receipt.json |
-| 7. 才进入 TTS、配乐、动效渲染 | — | 本机 Edge-TTS + PIL/ffmpeg | 见 v2_human_cut/ 与主 README |
+| 7. 才进入 TTS、配乐、动效渲染 | — | 本机既有 CosyVoice2 + PIL/ffmpeg；初混误用 Edge-TTS 被用户否决后，已按 channel_assets/host_voice_ref.wav 重配并重混 | 见 v2_human_cut/ 与主 README |
 
 ## 第 1 轮 FAIL 根因与修复（实际执行记录）
 
@@ -39,7 +39,7 @@ PASS 原文见 10_audit_round2_PASS.md，回执见 10_audit_round2_receipt.json�
 
 - **严防回退静态 PPT**：S2 终端素材 demo.mp4 全幅作主体并配真实部署回执动效；S3–S6 全部真动态（52 格矩阵→13/39 分区/滑窗流→预算条→超支条；长卷滚动/埋针/秒表；比例条/速度阶梯/时间账单；对话堆积→档案员投喂/咖啡/答案落桌）。已对照母版 QA 联系表逐场检查。
 - **守住角标与原貌**：S1 底部“真实 API 输出·界面为回执排版”；S2 底栏“实机命令重演·原始素材 demo.mp4（部署后复录，原部署未录屏）”；S3 脚注“来源：部署记录参考口径，非本期独立评测”；未修改 demo.cast / needle-1m.log 原文件。
-- **S4 留足气口**：TTS 为 +22% 的央金声线（非硬压）；“五分钟，十分钟，二十分钟，一路熬过二十六分半”所在 beat 保留 0.45 s 起停，并配 26:32 大表/环形进度与 5/10/15/20/26:32 刻度。
+- **S4 留足气口**：录音为频道既定参考声线（channel_assets/host_voice_ref.wav，本机 CosyVoice2 零样本），按审核稿保留 beat 起停；“五分钟，十分钟，二十分钟，一路熬过二十六分半”所在 beat 有 1.05 s 尾部停顿，并配 26:32 大表/环形进度与 5/10/15/20/26:32 刻度。（v2 初混曾误用 Edge-TTS +22%，已作废重配；稿子未改。）
 - **S3 补标 KV Heads = 2**：在 13 全局/39 SWA 图解区与 SWA 窗口标签同时出现。
 - **封面**：只保留两组主指标 92.4% / 26:32，无期号，无旧版信息卡风；缩略图由同源 1920×1080 缩到 1280×720。
 - **标题**：主标题按审核稿采用，无 EP 前缀。

@@ -1,8 +1,8 @@
 {
   "version": "v2_human_cut_audited_2026-12-20",
   "audit": "Gemini web MCP PASS task 78174dd0-537c-4e8a-b865-ff7f3a12ae80",
-  "voice": "zh-CN-YunjianNeural",
-  "rate": "+22%",
+  "voice": "CosyVoice2-0.5B zero-shot (established channel reference: channel_assets/host_voice_ref.wav)",
+  "rate": "speed=1.10; per-beat pitch-preserving fit to audited windows (atempo 0.743-1.250)",
   "scenes": [
     {
       "scene": 1,
@@ -299,5 +299,8 @@
       "sub": "装得下，只是入场券；跑得完，才算数。",
       "pause_after": 1.4
     }
-  ]
+  ],
+  "voice_reference": "channel_assets/host_voice_ref.wav (sha256 78547901db2c042824c27739e217fcad1fc88d542bedf816a1603202c73051be, 6.05s)",
+  "voice_engine": "D:\\AI\\CosyVoice2-0.5B (py312 CPU), pretrained_models/CosyVoice2-0.5B, zero-shot",
+  "voice_note": "v2 initial Edge-TTS draft rejected by user; restored established channel reference voice. sub_text unchanged from Gemini PASS V4."
 }

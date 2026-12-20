@@ -1,6 +1,7 @@
 {
   "project": "ep05_muse_glimmer",
-  "version": "v2_human_cut",
+  "version": "v2_human_cut (voice corrected: established channel reference)",
+  "voice_revision": "Edge-TTS draft rejected; audio re-synthesized with established channel reference voice, picture unchanged",
   "status": "ready_for_review_local_only_not_uploaded",
   "review_gate": "Gemini web MCP audit round 2 PASS; production followed PASS only",
   "master": "EP05_MuseGlimmer_1M_HumanCut_v2_1080p30_Clean.mp4",
@@ -20,14 +21,14 @@
     "channels": 2,
     "bit_rate": "~192k",
     "duration_s": 324.762,
-    "narration": "Edge-TTS zh-CN-YunjianNeural rate +22%, 35 beats",
+    "narration": "established channel voice via local CosyVoice2-0.5B zero-shot, reference channel_assets/host_voice_ref.wav; 35 beats fitted to audited beat windows",
     "music": "original procedural numpy synthesis 96 BPM; low level, voice-ducked",
     "mix_wav": "v2_human_cut/work/mix_full_48k_stereo.wav"
   },
   "deliverables": {
     "EP05_MuseGlimmer_1M_HumanCut_v2_1080p30_Clean.mp4": {
-      "bytes": 29975221,
-      "sha256": "4819d298f52d7b7efc36e99c8b9bfad97faf7b9337f302170560931cd172c5f1"
+      "bytes": 29998446,
+      "sha256": "73c074bec9f2f28b60e89e59d1fe298a2b6cc7e876605bd8675bf161e2276a9b"
     },
     "EP05_MuseGlimmer_1M_HumanCut_v2_Cover.jpg": {
       "bytes": 406620,

@@ -39,7 +39,7 @@
 · 结论只对应本次单槽位 32GB vGPU、Q6_K 权重 + q8_0 KV、llama.cpp 环境。默认 xhigh 冒烟/复测与 low 的对照仍在证据包中保留，本片没有把它简化成“必失败”。
 
 ▍制作与声明
-· 人类向重做版（v2 Human Cut）：口播为 Gemini 网页端 MCP 润色后、经同端审核 PASS 的最终逐字稿；口播由本机 Edge-TTS 合成（zh-CN-YunjianNeural，AI 旁白，不是真人录音）。
+· 人类向重做版（v2 Human Cut）：口播为 Gemini 网页端 MCP 润色后、经同端审核 PASS 的最终逐字稿；声线使用频道既定参考 channel_assets/host_voice_ref.wav（6.05 s），由本机 CosyVoice2-0.5B zero-shot 合成（AI 旁白，不是真人录音；远程 TTS 机已关机，全程未重连）。35 beats 生成后逐条做保持音高的轻微节奏适配，对齐回审核稿原定时间窗，不改字句。
 · 原创低音量程序化合成氛围底乐（脚本合成、非采样），随配音做 ducking；动效由 PIL/ffmpeg 脚本生成；无生成式实拍视频。
 · 章节：
 00:00 模型说 32G 装不下
