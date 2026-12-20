@@ -1,0 +1,208 @@
+{
+  "generated": "2026-12-20",
+  "episode_key": "ep05_muse_glimmer",
+  "public_title": "32GB显卡硬塞30B + 100万上下文：Muse Glimmer 1.5实测，读一遍要26分钟",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "vgpu_profile": "vGPU-32GB",
+    "vram_total_MiB": 32760,
+    "driver": "580.95.05",
+    "cpu": "Intel Xeon Platinum 8470Q",
+    "threads": 208,
+    "host_memory": "1 TiB",
+    "data_disk": "50 GB (26 GB used by model assets at time of measurement; 25 GB available)",
+    "note": "remote worker was no longer needed after live evidence acquisition; final rendering and QA were completed locally. User was told the machine could be shut down immediately."
+  },
+  "model": {
+    "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "quantization": "Q6_K",
+    "weight_file": "Muse-Glimmer-1.5-30B-Uncensored-Q6_K.gguf",
+    "weight_bytes": 22867239904,
+    "weight_GB_decimal": 22.87,
+    "mmproj_file": "mmproj-Muse-Glimmer-1.5-30B-Uncensored-BF16.gguf",
+    "mmproj_bytes": 3852786720,
+    "mmproj_GB_decimal": 3.85,
+    "architecture_from_deploy_record": {
+      "layers": 52,
+      "global_attention_layers": 13,
+      "sliding_window_layers": 39,
+      "sliding_window_tokens": 2048,
+      "kv_heads": 2,
+      "kv_full_fp16_GB_approx": 13.3,
+      "kv_q8_0_GB_approx": 6.7
+    }
+  },
+  "selection_from_deploy_record": {
+    "top1_agreement_Q6_K_pct": 96.85,
+    "top1_agreement_Q8_0_pct": 96.9,
+    "delta_percentage_points": 0.05,
+    "note": "from provided deployment record/materials; not an independent quality benchmark run in this episode",
+    "Q8_budget_gib": {
+      "weight": 27.6,
+      "q8_KV_1M": 6.5,
+      "total": 34.1,
+      "capacity": 32,
+      "exceeds": true
+    },
+    "Q6_budget": {
+      "weight_gib": 21.3,
+      "q8_KV_1M_gib_approx": 6.5,
+      "runtime_buffer_gib_approx": 1.8,
+      "note": "video rounds measured 30,281 MiB to 29.57 GiB total; component split is the deploy-record estimate"
+    }
+  },
+  "deployment": {
+    "download": {
+      "source": "hf-mirror",
+      "direct_huggingface_reachable": false,
+      "connections": 16,
+      "avg_MB_per_s_approx": 7.4,
+      "q6": {
+        "seconds": 3120,
+        "h_m_s": "52:00",
+        "size_match": true
+      },
+      "mmproj": {
+        "seconds": 524,
+        "h_m_s": "8:44",
+        "size_match": true
+      },
+      "total_seconds": 3644,
+      "h_m_s": "1:00:44"
+    },
+    "llama_cpp_commit": "af0cdb0a1e502a5610e4d44cb2047d27208f8c60",
+    "cuda_arch": "sm_89",
+    "build_ok": true,
+    "launch": {
+      "script": "./run-1m.sh",
+      "flags": "-ngl 99 -c 1048576 -np 1 -fa on --cache-type-k q8_0 --cache-type-v q8_0",
+      "ctx_slot": 1048576,
+      "n_ctx_slot_observed": 1048576,
+      "health": "{\"status\":\"ok\"}",
+      "vram_used_MiB": 30281,
+      "vram_total_MiB": 32760,
+      "vram_used_pct": 92.43,
+      "vram_free_MiB": 2479,
+      "vram_free_GiB_approx": 2.42,
+      "note": "snapshot 30,281; live snapshot during probes 30,297"
+    }
+  },
+  "smoke_and_effort": {
+    "short_generation_approx_tok_per_s": 29,
+    "evidence_values_tok_per_s": [
+      29.07,
+      29.26,
+      29.05
+    ],
+    "effort_recheck": {
+      "captured_at_cst": "2026-12-20 16:34",
+      "temperature": 0.2,
+      "max_tokens": 512,
+      "prompt": "用一句话介绍你自己，并算 84*3/2。",
+      "xhigh": {
+        "finish_reason": "stop",
+        "answer_correct": true,
+        "completion_tokens": 410,
+        "wall_seconds": 14.3,
+        "reasoning_chars": 1374,
+        "predicted_per_second": 29.08
+      },
+      "low": {
+        "finish_reason": "stop",
+        "answer_correct": true,
+        "completion_tokens": 151,
+        "wall_seconds": 5.27,
+        "reasoning_chars": 372,
+        "predicted_per_second": 29.05
+      },
+      "ratio_tokens": 2.715,
+      "ratio_wall": 2.713
+    },
+    "earlier_deploy_smoke": {
+      "default_effort": "xhigh",
+      "max_tokens": 512,
+      "outcome": "budget exhausted, no final answer text",
+      "source": "materials/final/DEPLOY-LOG.md line 38"
+    },
+    "caveat": "One early default smoke burned the full budget; a later low-temperature recheck completed under xhigh too, but at ~2.7x token/time cost. Both facts retained."
+  },
+  "needle_test": {
+    "method": "one pass single needle at ~10% depth; target code GLIMMER-7741-DELTA; end-only question; reasoning_effort=low; temperature=0; max_tokens=256; predicted_n differs per level as logged",
+    "scope_caveats": [
+      "One depth (~10%) and one needle only",
+      "Not multiple positions, multi-needle, multi-hop, cross-document reasoning",
+      "Verification-code recall is retrieval, not comprehension"
+    ],
+    "rows": [
+      {
+        "nominal": "128K",
+        "target_tokens_approx": 131072,
+        "actual_prompt_tokens": 148941,
+        "prompt_n": 148796,
+        "prefill_ms": 91314.076,
+        "prefill_s": 91.314076,
+        "prefill_tok_per_s": 1629.4968587318344,
+        "decode_tok_per_s": 21.82,
+        "output_tokens": 63,
+        "decode_s": 2.841109,
+        "wall_s": 94.3,
+        "needle_found": true
+      },
+      {
+        "nominal": "512K",
+        "target_tokens_approx": 461000,
+        "actual_prompt_tokens": 523341,
+        "prompt_n": 523196,
+        "prefill_ms": 529116.347,
+        "prefill_s": 529.116347,
+        "prefill_tok_per_s": 988.810878678069,
+        "decode_tok_per_s": 14.13,
+        "output_tokens": 63,
+        "decode_s": 4.388377,
+        "wall_s": 534.4,
+        "needle_found": true
+      },
+      {
+        "nominal": "1M",
+        "target_tokens_approx": 907000,
+        "actual_prompt_tokens": 1029453,
+        "prompt_n": 1029308,
+        "prefill_ms": 1591624.678,
+        "prefill_s": 1591.624678,
+        "prefill_tok_per_s": 646.7027146710275,
+        "decode_tok_per_s": 9.414,
+        "output_tokens": 53,
+        "decode_s": 5.523408,
+        "wall_s": 1598.6,
+        "needle_found": true
+      }
+    ],
+    "scaling": {
+      "prompt_tokens_ratio_512K_to_1M": 1.967,
+      "prefill_time_ratio_512K_to_1M": 3.008,
+      "prefill_time_exact_ratio": 3.008080712350397
+    }
+  },
+  "model_self_reports": {
+    "note": "Recorded literally as model outputs; unreliable and not evidence of weight provenance or capability.",
+    "observed": [
+      "我是 Meta AI，一个由 Meta 开发的智能助手，84*3/2 的结果是 126。",
+      "不是，我是 Muse Spark。我由 Meta 发布。",
+      "别只算权重，1M上下文的KV缓存才是大头。32GB显存装不下，只能靠内存换显存，速度会暴跌。"
+    ],
+    "source": "evidence/remote/live_probe_2026-12-20.json and live_effort_probe_2026-12-20.json"
+  },
+  "unverified": [
+    "vision with 1M: mmproj downloaded but 1M server did not load vision; /props reported modalities.vision=false",
+    "arbitrary needle depth/multiple needles/multi-hop/cross-document tasks",
+    "real comprehension/reasoning/summarization or coding quality of the model",
+    "weight provenance/training identity from self-report",
+    "power draw, temperatures and sustained thermal behavior",
+    "cross-turn prefix cache reuse, concurrent batching/throughput, other GPUs/quantizations/service configs"
+  ],
+  "conflict_resolution": {
+    "issue": "Older clean VIDEO-MATERIALS.md/prepared README predate the true 1M run and say not tested; final DEPLOY-LOG.md appended 15:47-16:14 true 1M pass, and remote needle-1m.log confirms.",
+    "adopted": "Final deployment log + remote needle-1m.log/session outputs.",
+    "not_adopted": "Obsolete pre-run notes as current results; no outdated claim in narration/cards."
+  }
+}

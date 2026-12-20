@@ -1,0 +1,27 @@
+{
+  "captured_at_cst": "2026-12-20 16:34",
+  "model_path": "models/Muse-Glimmer-1.5-30B-Uncensored-Q6_K.gguf",
+  "prompt": "用一句话介绍你自己，并算 84*3/2。",
+  "temperature": 0.2,
+  "max_tokens": 512,
+  "runs": [
+    {
+      "effort": "xhigh",
+      "finish_reason": "stop",
+      "content": "我是 Meta AI，一位由 Meta 构建的智能助手，84×3÷2 的结果是 126。",
+      "wall_seconds": 14.3,
+      "completion_tokens": 410,
+      "reasoning_chars": 1374,
+      "predicted_per_second": 29.08
+    },
+    {
+      "effort": "low",
+      "finish_reason": "stop",
+      "content": "我是 Meta AI，一个由 Meta 开发的智能助手，84*3/2 的结果是 126。",
+      "wall_seconds": 5.27,
+      "completion_tokens": 151,
+      "reasoning_chars": 372,
+      "predicted_per_second": 29.05
+    }
+  ]
+}

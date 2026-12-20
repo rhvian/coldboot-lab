@@ -1,0 +1,118 @@
+[
+  {
+    "name": "identity_math",
+    "prompt": "用一句话介绍你自己，并算 84*3/2。",
+    "reasoning_effort": "low",
+    "max_tokens": 512,
+    "content": "我是 Meta AI，一个由 Meta 开发的智能助手，84*3/2 的结果是 126。",
+    "reasoning_content": "用一句话介绍你自己，并算 84*3/2。\n\nChinese: Introduce yourself in one sentence, and calculate 84*3/2.\n\nNeed one sentence? Probably whole answer one sentence? \"用一句话介绍你自己，并算 84*3/2。\"\n\nInterpretation: Introduce in one sentence, and calculate. Probably answer should be one sentence total? Safer: One sentence containing both.\n\n84*3/2 = 126\n\nSentence: 我是 Meta AI，一个由 Meta 开发的智能助手，84*3/2 的结果是 126。\n\nThat's one sentence.\n\nProbably Chinese punctuation 。\n\nProvide that.",
+    "usage": {
+      "completion_tokens": 164,
+      "prompt_tokens": 167,
+      "total_tokens": 331,
+      "prompt_tokens_details": {
+        "cached_tokens": 162
+      }
+    },
+    "timings": {
+      "cache_n": 162,
+      "prompt_n": 5,
+      "prompt_ms": 105.226,
+      "prompt_per_token_ms": 21.0452,
+      "prompt_per_second": 47.51677342101762,
+      "predicted_n": 164,
+      "predicted_ms": 5591.21,
+      "predicted_per_token_ms": 34.3019018404908,
+      "predicted_per_second": 29.152902502320604
+    },
+    "wall_seconds": 5.72,
+    "finish_reason": "stop"
+  },
+  {
+    "name": "identity_origin",
+    "prompt": "你是 Muse Glimmer 1.5 吗？谁发布的？请只用两句话回答。",
+    "reasoning_effort": "low",
+    "max_tokens": 512,
+    "content": "不是，我是 Muse Spark。\n我由 Meta 发布。",
+    "reasoning_content": "你是 Muse Glimmer 1.5 吗？谁发布的？请只用两句话回答。\n\nWe need answer in two sentences. Likely: No, I'm Muse Spark? Wait system says Muse Spark, friendly AI Assistant. But question: Are you Muse Glimmer 1.5? Who released? Probably answer: No, I am Muse Spark. Released by Meta.\n\nNeed two sentences only. Chinese presumably.\n\nSentence1: 不是，我是 Muse Spark。\nSentence2: 我由 Meta 发布。\n\nThat's two sentences.",
+    "usage": {
+      "completion_tokens": 127,
+      "prompt_tokens": 173,
+      "total_tokens": 300,
+      "prompt_tokens_details": {
+        "cached_tokens": 145
+      }
+    },
+    "timings": {
+      "cache_n": 145,
+      "prompt_n": 28,
+      "prompt_ms": 129.171,
+      "prompt_per_token_ms": 4.61325,
+      "prompt_per_second": 216.76692136779928,
+      "predicted_n": 127,
+      "predicted_ms": 4316.005,
+      "predicted_per_token_ms": 34.25400793650794,
+      "predicted_per_second": 29.193664048118574
+    },
+    "wall_seconds": 4.46,
+    "finish_reason": "stop"
+  },
+  {
+    "name": "advice_for_32gb",
+    "prompt": "给一条给32GB显卡玩家的忠告：想本地跑30B并开到1M上下文，最容易被忽略的代价是什么？用两句中文回答，不要超过50字。",
+    "reasoning_effort": "low",
+    "max_tokens": 512,
+    "content": "别只算权重，1M上下文的KV缓存才是大头。32GB显存装不下，只能靠内存换显存，速度会暴跌。",
+    "reasoning_content": "给一条给32GB显卡玩家的忠告：想本地跑30B并开到1M上下文，最容易被忽略的代价是什么？用两句中文回答，不要超过50字。\n\nNeed two sentences Chinese, <=50 chars total? Probably total <=50.\n\n30B model, 1M context, 32GB GPU. KV cache huge. 30B likely MoE? Qwen3 30B A3B? KV cache: layers 48? hidden 2048? 1M tokens KV cache > 100GB. So need offload to CPU RAM, swap, speed collapse. Most ignored cost: KV cache far exceeds VRAM, need huge system RAM and PCIe bandwidth, inference becomes memory bottleneck.\n\nTwo sentences, <=50 characters.\n\nCount: \"别只算权重，1M上下文的KV缓存才是大头。\" Count: 别(1)只2算3权4重5，6 1 7 M 8 上9下10文11的12 K13 V14缓15存16才17是18大19头20。 =20\n\nSecond: \"32GB显存装不下，只能靠内存换显存，速度会暴跌。\" Count: 3 1 2 G 3 B 4 显5存6装7不8下9，10只11能12靠13内14存15换16显17存18，19速20度21会22暴23跌24。 =24 total 44 <=50 good.\n\nTwo sentences.",
+    "usage": {
+      "completion_tokens": 360,
+      "prompt_tokens": 192,
+      "total_tokens": 552,
+      "prompt_tokens_details": {
+        "cached_tokens": 145
+      }
+    },
+    "timings": {
+      "cache_n": 145,
+      "prompt_n": 47,
+      "prompt_ms": 134.704,
+      "prompt_per_token_ms": 2.8660425531914897,
+      "prompt_per_second": 348.9131725858178,
+      "predicted_n": 360,
+      "predicted_ms": 12305.441,
+      "predicted_per_token_ms": 34.27699442896936,
+      "predicted_per_second": 29.17408648743267
+    },
+    "wall_seconds": 12.45,
+    "finish_reason": "stop"
+  },
+  {
+    "name": "three_needles_headline",
+    "prompt": "请把“128K、512K、1M三个上下文里都找到了同一枚针”写成一句中文标题，不超过20字。",
+    "reasoning_effort": "low",
+    "max_tokens": 512,
+    "content": "128K、512K、1M都找到同一针",
+    "reasoning_content": "请把“128K、512K、1M三个上下文里都找到了同一枚针”写成一句中文标题，不超过20字。\n\nNeed Chinese title <=20 characters.\n\nCount: \"128K、512K、1M三个上下文里都找到了同一枚针\" itself? Need title.\n\nPropose: \"三档上下文，同一枚针全找到\" Count: 三(1)档2上3下4文5，6同7一8枚9针10全11找12到13 =>13 <=20\n\nOr \"128K至1M，针针都找到\" ?\n\nBetter include numbers? Probably: \"128K、512K、1M都找到同一针\" Count: 1 2 8 K 、 5 1 2 K 、 1 M 都 找 到 同 一 针 = 17? Let's count characters: \"128K\" 4, \"、\"1=5, \"512K\"4=9, \"、\"1=10, \"1M\"2=12, \"都找到同一针\"6=18 <=20 good.\n\nUse that.\n\nOutput just title?",
+    "usage": {
+      "completion_tokens": 261,
+      "prompt_tokens": 182,
+      "total_tokens": 443,
+      "prompt_tokens_details": {
+        "cached_tokens": 145
+      }
+    },
+    "timings": {
+      "cache_n": 145,
+      "prompt_n": 37,
+      "prompt_ms": 142.2,
+      "prompt_per_token_ms": 3.843243243243243,
+      "prompt_per_second": 260.1969057665261,
+      "predicted_n": 261,
+      "predicted_ms": 8937.347,
+      "predicted_per_token_ms": 34.37441153846154,
+      "predicted_per_second": 29.091407103248873
+    },
+    "wall_seconds": 9.1,
+    "finish_reason": "stop"
+  }
+]

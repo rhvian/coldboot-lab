@@ -1,0 +1,13 @@
++ for u in "https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/archive/af0cdb0a1e502a5610e4d44cb2047d27208f8c60.tar.gz" "https://github.com/ggml-org/llama.cpp/archive/af0cdb0a1e502a5610e4d44cb2047d27208f8c60.tar.gz"
++ curl -sL --retry 3 -o llama.tar.gz https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/archive/af0cdb0a1e502a5610e4d44cb2047d27208f8c60.tar.gz
++ tar tzf llama.tar.gz
++ break
++ tar xzf llama.tar.gz
++ mv llama.cpp-af0cdb0a1e502a5610e4d44cb2047d27208f8c60 llama.cpp
++ ls llama.cpp
++ head -3
+AGENTS.md
+AUTHORS
+CMakeLists.txt
++ echo LLAMA_SRC_OK
+LLAMA_SRC_OK

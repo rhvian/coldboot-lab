@@ -1,0 +1,5 @@
+target_tokens~461000 prompt_tokens=523341
+answer: GLIMMER-7741-DELTA
+needle_found=True
+timings: {'cache_n': 145, 'prompt_n': 523196, 'prompt_ms': 529116.347, 'prompt_per_token_ms': 1.011315734447511, 'prompt_per_second': 988.810878678069, 'predicted_n': 63, 'predicted_ms': 4388.377, 'predicted_per_token_ms': 70.7802741935484, 'predicted_per_second': 14.128230095089824}
+wall_seconds=534.4
