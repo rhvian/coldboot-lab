@@ -1,0 +1,40 @@
+{
+  "mobius_bf16": {
+    "total": 64,
+    "correct": 63,
+    "accuracy_pct": 98.4,
+    "elapsed_s": 32.62
+  },
+  "mobius_fp16": {
+    "total": 64,
+    "correct": 63,
+    "accuracy_pct": 98.4,
+    "elapsed_s": 18.99
+  },
+  "mobius_int4": {
+    "total": 64,
+    "correct": 63,
+    "accuracy_pct": 98.4,
+    "elapsed_s": 77.26
+  },
+  "qwen4_35b": {
+    "tag": "Qwen4-35B-A3B",
+    "model": "Qwen4-35B-A3B-Q4_K_M",
+    "total": 64,
+    "correct": 62,
+    "accuracy_pct": 96.9,
+    "elapsed_s": 153.71,
+    "prompt_tokens": 6685,
+    "completion_tokens": 136
+  },
+  "deepseek": {
+    "tag": "DeepSeek",
+    "model": "deepseek-chat",
+    "total": 64,
+    "correct": 60,
+    "accuracy_pct": 93.8,
+    "elapsed_s": 187.6,
+    "prompt_tokens": 5134,
+    "completion_tokens": 98
+  }
+}

@@ -1,0 +1,630 @@
+[
+  {
+    "id": "en_noul_01",
+    "type": "noul",
+    "text": "My laptop arrived with a shattered screen and won't boot. Refund me now.",
+    "instructions": "Is the customer requesting a refund?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_02",
+    "type": "noul",
+    "text": "Just wanted to say thanks, the replacement cable works great!",
+    "instructions": "Is the customer complaining?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_03",
+    "type": "noul",
+    "text": "Invoice #4421 was charged twice on my Visa card yesterday.",
+    "instructions": "Is this a billing issue?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_04",
+    "type": "noul",
+    "text": "Can you share the API rate limit documentation for v2?",
+    "instructions": "Is the user asking about shipping?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_05",
+    "type": "noul",
+    "text": "Our production database has been unreachable for 20 minutes!",
+    "instructions": "Is this an urgent outage?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_06",
+    "type": "noul",
+    "text": "Please update our newsletter preferences to monthly digest.",
+    "instructions": "Is this an urgent outage?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_07",
+    "type": "noul",
+    "text": "We need delivery before Friday 5 PM or the event is ruined.",
+    "instructions": "Is there an explicit deadline?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_08",
+    "type": "noul",
+    "text": "Whenever you get a chance, could you explain how SSO works?",
+    "instructions": "Is there an explicit deadline?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_09",
+    "type": "noul",
+    "text": "I forgot my password and locked myself out of the admin portal.",
+    "instructions": "Is this an account access issue?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_10",
+    "type": "noul",
+    "text": "The tracking link says delivered, but nothing is at my front door.",
+    "instructions": "Is this a missing package report?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_11",
+    "type": "noul",
+    "text": "Order #8812 has been stuck in customs for 9 days.",
+    "instructions": "Is the item damaged?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_12",
+    "type": "noul",
+    "text": "This is the third time your app crashed and deleted my draft. Unacceptable!",
+    "instructions": "Is the user angry?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_13",
+    "type": "noul",
+    "text": "Hi team, attached is our signed NDA for Q1 onboarding.",
+    "instructions": "Does the message mention an NDA?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_14",
+    "type": "noul",
+    "text": "Could we schedule a demo next Tuesday afternoon?",
+    "instructions": "Is the user asking to cancel?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_15",
+    "type": "noul",
+    "text": "Cancel my Pro subscription immediately and delete my card.",
+    "instructions": "Is the user asking to cancel?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_16",
+    "type": "noul",
+    "text": "The coffee mug came chipped along the handle.",
+    "instructions": "Is the product physically damaged?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_17",
+    "type": "noul",
+    "text": "Everything arrived intact and two days early, appreciate it.",
+    "instructions": "Is the product physically damaged?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_18",
+    "type": "noul",
+    "text": "Error 502 Bad Gateway appears on every checkout attempt.",
+    "instructions": "Is checkout failing?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_19",
+    "type": "noul",
+    "text": "Where can I download my 2025 annual tax receipt?",
+    "instructions": "Is this a technical bug report?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_20",
+    "type": "noul",
+    "text": "Your sales rep promised a 20% discount that isn't on the bill.",
+    "instructions": "Is there a pricing discrepancy?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_21",
+    "type": "noul",
+    "text": "Our backup cron job hasn't sent a heartbeat in 91 hours.",
+    "instructions": "Is the backup overdue?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_22",
+    "type": "noul",
+    "text": "All four servers passed TCP 443 health check under 65 ms.",
+    "instructions": "Are any servers down?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_23",
+    "type": "noul",
+    "text": "Please add two more seats to our enterprise workspace.",
+    "instructions": "Is the customer expanding usage?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_24",
+    "type": "noul",
+    "text": "Do you support SAML 2.0 with Okta?",
+    "instructions": "Is this a pre-sales or integration question?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_25",
+    "type": "noul",
+    "text": "I received size Medium instead of the Large I ordered.",
+    "instructions": "Did the customer receive the wrong item?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_26",
+    "type": "noul",
+    "text": "My laptop arrived with a shattered screen and won't boot. Refund me now.",
+    "instructions": "Does this message require immediate human escalation?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_27",
+    "type": "noul",
+    "text": "Just wanted to say thanks, the replacement cable works great!",
+    "instructions": "Is the sender expressing satisfaction?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_28",
+    "type": "noul",
+    "text": "Invoice #4421 was charged twice on my Visa card yesterday.",
+    "instructions": "Does this message require immediate human escalation?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_29",
+    "type": "noul",
+    "text": "Can you share the API rate limit documentation for v2?",
+    "instructions": "Is the sender expressing satisfaction?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_30",
+    "type": "noul",
+    "text": "Our production database has been unreachable for 20 minutes!",
+    "instructions": "Does this message require immediate human escalation?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_31",
+    "type": "noul",
+    "text": "Please update our newsletter preferences to monthly digest.",
+    "instructions": "Is the sender expressing satisfaction?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_32",
+    "type": "noul",
+    "text": "We need delivery before Friday 5 PM or the event is ruined.",
+    "instructions": "Does this message require immediate human escalation?",
+    "gold": true
+  },
+  {
+    "id": "en_noul_33",
+    "type": "noul",
+    "text": "Whenever you get a chance, could you explain how SSO works?",
+    "instructions": "Is the sender expressing satisfaction?",
+    "gold": false
+  },
+  {
+    "id": "en_noul_34",
+    "type": "noul",
+    "text": "I forgot my password and locked myself out of the admin portal.",
+    "instructions": "Does this message require immediate human escalation?",
+    "gold": false
+  },
+  {
+    "id": "en_choice_01",
+    "type": "choice",
+    "text": "The glass lamp shade arrived cracked in half.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "returns"
+  },
+  {
+    "id": "en_choice_02",
+    "type": "choice",
+    "text": "You billed my credit card twice for invoice #9012.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "billing"
+  },
+  {
+    "id": "en_choice_03",
+    "type": "choice",
+    "text": "My package has been stuck at the depot for a week.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "shipping"
+  },
+  {
+    "id": "en_choice_04",
+    "type": "choice",
+    "text": "Getting HTTP 500 whenever I call /v1/export.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "tech_support"
+  },
+  {
+    "id": "en_choice_05",
+    "type": "choice",
+    "text": "Sent me red sneakers instead of blue.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "returns"
+  },
+  {
+    "id": "en_choice_06",
+    "type": "choice",
+    "text": "Need a VAT invoice copy for October.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "billing"
+  },
+  {
+    "id": "en_choice_07",
+    "type": "choice",
+    "text": "FedEx says delivered but my porch is empty.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "shipping"
+  },
+  {
+    "id": "en_choice_08",
+    "type": "choice",
+    "text": "Two-factor authentication code is never arriving.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "tech_support"
+  },
+  {
+    "id": "en_choice_09",
+    "type": "choice",
+    "text": "The power adapter sparks when plugged in.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "returns"
+  },
+  {
+    "id": "en_choice_10",
+    "type": "choice",
+    "text": "How do I downgrade from Enterprise to Starter?",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "billing"
+  },
+  {
+    "id": "en_choice_11",
+    "type": "choice",
+    "text": "Can I change the delivery address before dispatch?",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "shipping"
+  },
+  {
+    "id": "en_choice_12",
+    "type": "choice",
+    "text": "Desktop client freezes on Windows 11 startup.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "tech_support"
+  },
+  {
+    "id": "en_choice_13",
+    "type": "choice",
+    "text": "Missing two screws from the desk assembly kit.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "returns"
+  },
+  {
+    "id": "en_choice_14",
+    "type": "choice",
+    "text": "Why is there an unexpected $49 overage charge?",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "billing"
+  },
+  {
+    "id": "en_choice_15",
+    "type": "choice",
+    "text": "Tracking number shows invalid on carrier site.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "shipping"
+  },
+  {
+    "id": "en_choice_16",
+    "type": "choice",
+    "text": "SSL certificate expired on our custom domain.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "tech_support"
+  },
+  {
+    "id": "en_choice_17",
+    "type": "choice",
+    "text": "Screen has a vertical dead pixel line out of the box.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "returns"
+  },
+  {
+    "id": "en_choice_18",
+    "type": "choice",
+    "text": "Please cancel auto-renewal before next month.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "billing"
+  },
+  {
+    "id": "en_choice_19",
+    "type": "choice",
+    "text": "Customs asked for a commercial packing slip.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "shipping"
+  },
+  {
+    "id": "en_choice_20",
+    "type": "choice",
+    "text": "Webhook retries are duplicating database rows.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "tech_support"
+  },
+  {
+    "id": "en_choice_21",
+    "type": "choice",
+    "text": "The jacket zipper broke on first use.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "returns"
+  },
+  {
+    "id": "en_choice_22",
+    "type": "choice",
+    "text": "Update our billing email to finance@example.com.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "billing"
+  },
+  {
+    "id": "en_choice_23",
+    "type": "choice",
+    "text": "Will express delivery arrive before Saturday?",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "shipping"
+  },
+  {
+    "id": "en_choice_24",
+    "type": "choice",
+    "text": "Python SDK throws TimeoutError on large uploads.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "tech_support"
+  },
+  {
+    "id": "en_choice_25",
+    "type": "choice",
+    "text": "Received an empty box with torn tape.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "returns"
+  },
+  {
+    "id": "en_choice_26",
+    "type": "choice",
+    "text": "Need a refund for accidental annual plan renewal.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "billing"
+  },
+  {
+    "id": "en_choice_27",
+    "type": "choice",
+    "text": "Courier left the parcel at the wrong building.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "shipping"
+  },
+  {
+    "id": "en_choice_28",
+    "type": "choice",
+    "text": "SSH port 22 connection refused after OS reinstall.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "tech_support"
+  },
+  {
+    "id": "en_choice_29",
+    "type": "choice",
+    "text": "Headphones left ear cup produces no sound.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "returns"
+  },
+  {
+    "id": "en_choice_30",
+    "type": "choice",
+    "text": "Discount coupon code failed at checkout payment.",
+    "instructions": "Which team should handle this message?",
+    "criteria": {
+      "returns": "Damaged, broken, defective, or wrong goods",
+      "shipping": "Delivery status, tracking, customs, or missing parcels",
+      "billing": "Invoices, double charges, refunds of fees, or subscriptions",
+      "tech_support": "Bugs, crashes, login failures, APIs, or server outages"
+    },
+    "gold": "billing"
+  }
+]

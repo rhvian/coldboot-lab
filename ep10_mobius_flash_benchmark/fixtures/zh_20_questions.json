@@ -1,0 +1,282 @@
+[
+  {
+    "id": "zh_01",
+    "text": "【紧急告警】备份节点 bak-02 已超过 72 小时未上报 Restic 快照，请立即排查。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "ops_alert",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_02",
+    "text": "尊敬的用户，您的 AutoDL 账户余额已不足 10 元，容器将在余额耗尽后自动关机。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "billing",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_03",
+    "text": "双十二限时狂欢！全场云服务器 1 折起，新用户再送 500 元代金券！",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "promo",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  },
+  {
+    "id": "zh_04",
+    "text": "你好，我刚买的台灯灯罩裂了，麻烦帮我换货或者直接退款。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "support",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_05",
+    "text": "您的域名 example.com 将于 3 天后到期，未及时续费将被暂停解析。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "ops_alert",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_06",
+    "text": "每周精选：2026 年最值得关注的十个开源 AI 项目合集。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "promo",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  },
+  {
+    "id": "zh_07",
+    "text": "2026-12-16 消费账单已生成：5090 容器实例共扣费 21.11 元。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "billing",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  },
+  {
+    "id": "zh_08",
+    "text": "SSH 登录失败：端口 22 连接被远端主机拒绝，请检查防火墙规则。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "ops_alert",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_09",
+    "text": "请问你们的监控面板支持导出 CSV 历史记录吗？",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "support",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  },
+  {
+    "id": "zh_10",
+    "text": "黑五返场！买一年送一年，点击立即领取专属优惠码。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "promo",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  },
+  {
+    "id": "zh_11",
+    "text": "服务器重装 Debian 12 已完成，Web 服务尚未安装，当前仅开放 TCP 22。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "ops_alert",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  },
+  {
+    "id": "zh_12",
+    "text": "您申请的 299 元订单退款已原路退回，预计 1-3 个工作日到账。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "billing",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  },
+  {
+    "id": "zh_13",
+    "text": "你们的客户端每次更新都闪退，已经耽误我一上午工作了，赶紧解决！",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "support",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_14",
+    "text": "SSL 证书 example.com 将于 48 小时后失效，自动续签任务失败。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "ops_alert",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_15",
+    "text": "订阅确认：感谢关注冷启动技术周刊，退订请点底部链接。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "promo",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  },
+  {
+    "id": "zh_16",
+    "text": "本月信用卡自动扣款失败，请更新支付方式以免服务中断。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "billing",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_17",
+    "text": "快递显示已签收但我根本没收到货，门卫也说没见到包裹。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "support",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_18",
+    "text": "节点 hk-01 CPU 负载持续 99% 超过 15 分钟，HTTP 探针超时。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "ops_alert",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": true
+  },
+  {
+    "id": "zh_19",
+    "text": "年终大促最后两小时，存储扩容包低至 5 折，错过再等一年！",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "promo",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  },
+  {
+    "id": "zh_20",
+    "text": "感谢客服耐心解答，按照步骤重设权限后已经恢复正常了。",
+    "choice_instructions": "这封中文消息属于哪一类？",
+    "choice_criteria": {
+      "ops_alert": "服务器宕机、备份失败、端口异常、域名/证书到期告警",
+      "billing": "账单扣费、余额不足、续费通知、退款",
+      "promo": "广告促销、营销折扣、新闻通讯",
+      "support": "普通产品咨询、售后退换或使用问题"
+    },
+    "gold_choice": "support",
+    "urgent_instructions": "这条消息是否需要人工立刻跟进处理？",
+    "gold_urgent": false
+  }
+]
