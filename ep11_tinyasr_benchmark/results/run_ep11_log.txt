@@ -1,0 +1,64 @@
+========================================================================
+  EP11 TinyASR (Telegram 36MB INT4) Local CPU Benchmark
+  CPU: Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
+  Model: zh.tzf.gz (36M) -> zh.tzf (48M)
+========================================================================
+
+[STAGE 1/5] Compiling official unmodified TinyASR (zero dependencies) ...
+   Compiling tinyasr v0.1.0 (/tmp/tinyasr_ep11_build)
+    Finished `release` profile [optimized] target(s) in 29.49s
+  -> Official Rust staticlib built in 32.10s
+-rwxr-xr-x 1 root root 6.1M Dec 31 17:59 /tmp/tinyasr_ep11_build/tinyasr_orig
+-rw-r--r-- 2 root root  26M Dec 31 17:59 target/release/libtinyasr.a
+
+[STAGE 2/5] Official Unmodified TinyASR (1 thread, default Silero VAD) ...
+>>> TEST [ORIG]: real6 (real6.raw)
+RESULT | threads=1 | load=1.059s | audio=6.05s | time=0.827s | speed=7.3x | rss=86.4 MiB | pieces=1
+>>> TEST [ORIG]: host_ref (host_ref.raw)
+RESULT | threads=1 | load=1.095s | audio=6.05s | time=0.795s | speed=7.6x | rss=86.9 MiB | pieces=1
+>>> TEST [ORIG]: tts60 (tts60.raw)
+RESULT | threads=1 | load=1.104s | audio=60.00s | time=0.143s | speed=419.6x | rss=71.9 MiB | pieces=0
+>>> TEST [ORIG]: ep10_60_orig (ep10_indextts60.raw)
+RESULT | threads=1 | load=1.096s | audio=60.00s | time=10.315s | speed=5.8x | rss=121.8 MiB | pieces=5
+
+[STAGE 3/5] Silero VAD Forensics: logging VAD probs & bypassing VAD ...
+  -> Patched src/file.rs with VAD telemetry + bypass (self.vad_in = true)
+    |                      ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_vad_off`
+
+warning: `tinyasr` (lib) generated 2 warnings (run `cargo fix --lib -p tinyasr` to apply 2 suggestions)
+    Finished `release` profile [optimized] target(s) in 27.14s
+>>> TEST [NOVAD + VAD_DIAG]: tts60.raw (EP02 TTS 60s)
+  [VAD_DIAG] chunks=500 | p>0.5: 0 | p>0.1: 2 | max_p=0.2332
+  [VAD_DIAG] chunks=1000 | p>0.5: 0 | p>0.1: 2 | max_p=0.2332
+  [VAD_DIAG] chunks=1500 | p>0.5: 0 | p>0.1: 2 | max_p=0.2332
+RESULT | threads=1 | load=0.982s | audio=60.00s | time=5.224s | speed=11.5x | rss=108.0 MiB | pieces=0
+>>> TEST [NOVAD + VAD_DIAG]: ep10_indextts60.raw (EP10 IndexTTS-2 60s)
+  [VAD_DIAG] chunks=500 | p>0.5: 384 | p>0.1: 430 | max_p=1.0000
+  [VAD_DIAG] chunks=1000 | p>0.5: 757 | p>0.1: 843 | max_p=1.0000
+  [VAD_DIAG] chunks=1500 | p>0.5: 1135 | p>0.1: 1255 | max_p=1.0000
+RESULT | threads=1 | load=1.008s | audio=60.00s | time=9.845s | speed=6.1x | rss=119.4 MiB | pieces=5
+
+[STAGE 4/5] CPU Thread Scaling (1 / 2 / 4 / 8 threads) on 6m03s Long Audio ...
+>>> TEST [orig, 1T]: ep10_indextts_full.raw (363.4s)
+RESULT | threads=1 | load=1.032s | audio=363.40s | time=68.825s | speed=5.3x | rss=141.7 MiB | pieces=37
+>>> TEST [orig, 2T]: ep10_indextts_full.raw (363.4s)
+RESULT | threads=2 | load=1.089s | audio=363.40s | time=41.417s | speed=8.8x | rss=153.3 MiB | pieces=37
+>>> TEST [orig, 4T]: ep10_indextts_full.raw (363.4s)
+RESULT | threads=4 | load=1.018s | audio=363.40s | time=28.944s | speed=12.6x | rss=186.1 MiB | pieces=37
+>>> TEST [orig, 8T]: ep10_indextts_full.raw (363.4s)
+RESULT | threads=8 | load=1.046s | audio=363.40s | time=27.585s | speed=13.2x | rss=209.8 MiB | pieces=37
+
+[STAGE 5/5] Exact Chinese CER Scoring vs EP10 Ground Truth ...
+  [ep10_60_novad         ] chars= 346 | CER=14.24% | preview: 上一期我们把35B大模型硬塞进了老显卡。这一期我们测一个九B小模型，不说话，只干活。你让A镇的管油箱、锂文件、做客服、分
+  [ep10_60_orig          ] chars= 346 | CER=14.24% | preview: 上一期我们把35B大模型硬塞进了老显卡。这一期我们测一个九B小模型，不说话，只干活。你让A镇的管油箱、锂文件、做客服、分
+  [ep10_full_orig_1t     ] chars=2075 | CER=16.93% | preview: 上一期我们把35B大模型硬塞进了老显卡。这一期我们测一个九B小模型，不说话，只干活。你让A镇的管油箱、锂文件、做客服、分
+  [ep10_full_orig_2t     ] chars=2075 | CER=16.93% | preview: 上一期我们把35B大模型硬塞进了老显卡。这一期我们测一个九B小模型，不说话，只干活。你让A镇的管油箱、锂文件、做客服、分
+  [ep10_full_orig_4t     ] chars=2075 | CER=16.93% | preview: 上一期我们把35B大模型硬塞进了老显卡。这一期我们测一个九B小模型，不说话，只干活。你让A镇的管油箱、锂文件、做客服、分
+  [ep10_full_orig_8t     ] chars=2075 | CER=16.93% | preview: 上一期我们把35B大模型硬塞进了老显卡。这一期我们测一个九B小模型，不说话，只干活。你让A镇的管油箱、锂文件、做客服、分
+  [host_ref              ] chars=  48 | preview: 打这个有的，我不是特别想跟着对线，兄弟们，打这个有的。我不是特别想跟着对线的，我想玩点闲门东西。
+  [real6                 ] chars=  48 | preview: 打这个有的，我不是特别想跟着对线，兄弟们，打这个有的。我不是特别想跟着对线的，我想玩点闲门东西。
+  [tts60                 ] chars=   0 | preview: 
+  [tts60_novad           ] chars=   0 | preview: 
+SAVED -> <EP11_ROOT>/02_assets/bench_results/bench_tinyasr_text.json
+
+========================================================================
