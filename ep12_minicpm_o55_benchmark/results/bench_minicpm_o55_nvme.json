@@ -1,0 +1,254 @@
+{
+  "gpu": "RTX 2080 Ti 22GB",
+  "storage": "WSL2_NVMe_ext4",
+  "groups": {
+    "B_nvme_les2_fc_off": {
+      "tag": "B_nvme_les2_fc_off",
+      "storage": "WSL2_NVMe_ext4",
+      "fc_mode": false,
+      "status": "ok",
+      "omni_init_s": 9.9,
+      "units": [
+        {
+          "cnt": 1,
+          "unit_total_s": 1.912,
+          "decode_s": 1.909,
+          "ttft_ms": 1908.7,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1693,
+          "text": ""
+        },
+        {
+          "cnt": 2,
+          "unit_total_s": 1.847,
+          "decode_s": 1.844,
+          "ttft_ms": 1843.0,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1716,
+          "text": ""
+        },
+        {
+          "cnt": 3,
+          "unit_total_s": 1.929,
+          "decode_s": 1.926,
+          "ttft_ms": 1924.9,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1725,
+          "text": ""
+        },
+        {
+          "cnt": 4,
+          "unit_total_s": 1.977,
+          "decode_s": 1.975,
+          "ttft_ms": 1973.2,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1724,
+          "text": ""
+        },
+        {
+          "cnt": 5,
+          "unit_total_s": 2.047,
+          "decode_s": 2.044,
+          "ttft_ms": 2042.7,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1725,
+          "text": ""
+        },
+        {
+          "cnt": 6,
+          "unit_total_s": 2.051,
+          "decode_s": 2.049,
+          "ttft_ms": 2047.5,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1733,
+          "text": ""
+        },
+        {
+          "cnt": 7,
+          "unit_total_s": 1.809,
+          "decode_s": 1.806,
+          "ttft_ms": 1804.4,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1727,
+          "text": ""
+        },
+        {
+          "cnt": 8,
+          "unit_total_s": 1.752,
+          "decode_s": 1.75,
+          "ttft_ms": 1748.2,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1729,
+          "text": ""
+        },
+        {
+          "cnt": 9,
+          "unit_total_s": 1.893,
+          "decode_s": 1.89,
+          "ttft_ms": 1889.0,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1731,
+          "text": ""
+        },
+        {
+          "cnt": 10,
+          "unit_total_s": 1.939,
+          "decode_s": 1.936,
+          "ttft_ms": 1934.9,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12673,
+          "ram_mib": 1734,
+          "text": ""
+        }
+      ],
+      "peak_vram_mib": 12673,
+      "peak_ram_mib": 1734,
+      "median_sec_per_1s_input": 1.921,
+      "mean_sec_per_1s_input": 1.916,
+      "tts_wavs_generated": 0
+    },
+    "C_nvme_les2_fc_on": {
+      "tag": "C_nvme_les2_fc_on",
+      "storage": "WSL2_NVMe_ext4",
+      "fc_mode": true,
+      "status": "ok",
+      "omni_init_s": 5.99,
+      "units": [
+        {
+          "cnt": 1,
+          "unit_total_s": 2.705,
+          "decode_s": 2.702,
+          "ttft_ms": 2209.8,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12972,
+          "ram_mib": 1847,
+          "text": ""
+        },
+        {
+          "cnt": 2,
+          "unit_total_s": 4.69,
+          "decode_s": 4.687,
+          "ttft_ms": 1812.6,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12972,
+          "ram_mib": 1816,
+          "text": ""
+        },
+        {
+          "cnt": 3,
+          "unit_total_s": 4.131,
+          "decode_s": 4.128,
+          "ttft_ms": 1705.4,
+          "tokens": 0,
+          "is_listen": true,
+          "vram_mib": 12972,
+          "ram_mib": 1797,
+          "text": ""
+        },
+        {
+          "cnt": 4,
+          "unit_total_s": 3.752,
+          "decode_s": 3.749,
+          "ttft_ms": 2078.1,
+          "tokens": 1,
+          "is_listen": false,
+          "vram_mib": 12974,
+          "ram_mib": 1805,
+          "text": "上一期我们把35"
+        },
+        {
+          "cnt": 5,
+          "unit_total_s": 4.118,
+          "decode_s": 4.116,
+          "ttft_ms": 1955.4,
+          "tokens": 1,
+          "is_listen": false,
+          "vram_mib": 13062,
+          "ram_mib": 1808,
+          "text": "5B大模型"
+        },
+        {
+          "cnt": 6,
+          "unit_total_s": 4.036,
+          "decode_s": 4.034,
+          "ttft_ms": 1957.1,
+          "tokens": 1,
+          "is_listen": false,
+          "vram_mib": 13058,
+          "ram_mib": 1815,
+          "text": "硬塞进了老显"
+        },
+        {
+          "cnt": 7,
+          "unit_total_s": 4.134,
+          "decode_s": 4.131,
+          "ttft_ms": 2057.2,
+          "tokens": 1,
+          "is_listen": false,
+          "vram_mib": 13058,
+          "ram_mib": 1844,
+          "text": "卡，性能吊打谁？”"
+        },
+        {
+          "cnt": 8,
+          "unit_total_s": 3.929,
+          "decode_s": 3.927,
+          "ttft_ms": 1973.3,
+          "tokens": 1,
+          "is_listen": false,
+          "vram_mib": 13121,
+          "ram_mib": 1838,
+          "text": "然后开头要"
+        },
+        {
+          "cnt": 9,
+          "unit_total_s": 4.205,
+          "decode_s": 4.202,
+          "ttft_ms": 2093.6,
+          "tokens": 1,
+          "is_listen": false,
+          "vram_mib": 13121,
+          "ram_mib": 1843,
+          "text": "吸引观众，比如“你敢"
+        },
+        {
+          "cnt": 10,
+          "unit_total_s": 3.871,
+          "decode_s": 3.869,
+          "ttft_ms": 1854.4,
+          "tokens": 1,
+          "is_listen": false,
+          "vram_mib": 13121,
+          "ram_mib": 1835,
+          "text": "信？一块"
+        }
+      ],
+      "peak_vram_mib": 13121,
+      "peak_ram_mib": 1847,
+      "median_sec_per_1s_input": 4.077,
+      "mean_sec_per_1s_input": 3.957,
+      "tts_wavs_generated": 6
+    }
+  }
+}

@@ -1,0 +1,58 @@
+
+==============================================================================
+  GROUP: A_default_offload | fc_mode=False | args=
+==============================================================================
+  [HEALTH] Server up in 2.19s | VRAM=1384 MiB | RAM=923 MiB
+  [OMNI_INIT] ok=True in 141.22s | VRAM=16644 MiB | RAM=1518 MiB
+  [UNIT 01] prefill= 0.00s | decode=14.65s | TOTAL=14.65s/1s | VRAM=16684MiB | LISTEN | 
+  [UNIT 02] prefill= 0.00s | decode= 3.78s | TOTAL= 3.79s/1s | VRAM=16684MiB | LISTEN | 
+  [UNIT 03] prefill= 0.00s | decode= 2.71s | TOTAL= 2.72s/1s | VRAM=16684MiB | LISTEN | 
+  [UNIT 04] prefill= 0.00s | decode= 2.49s | TOTAL= 2.49s/1s | VRAM=16684MiB | LISTEN | 
+  [UNIT 05] prefill= 0.00s | decode= 1.66s | TOTAL= 1.66s/1s | VRAM=16640MiB | LISTEN | 
+  [UNIT 06] prefill= 0.00s | decode= 1.47s | TOTAL= 1.47s/1s | VRAM=16627MiB | LISTEN | 
+  [UNIT 07] prefill= 0.00s | decode= 1.55s | TOTAL= 1.56s/1s | VRAM=16623MiB | LISTEN | 
+  [UNIT 08] prefill= 0.00s | decode= 1.22s | TOTAL= 1.22s/1s | VRAM=16623MiB | LISTEN | 
+  [UNIT 09] prefill= 0.00s | decode= 1.34s | TOTAL= 1.34s/1s | VRAM=16626MiB | LISTEN | 
+  [UNIT 10] prefill= 0.00s | decode= 1.14s | TOTAL= 1.14s/1s | VRAM=16626MiB | LISTEN | 
+  [BREAK] interrupt latency = 2.7 ms | resp={'success': True}
+  >>> SUMMARY [A_default_offload]: median=1.61s/1s (redline 1.25s) | peak_VRAM=16684 MiB | peak_RAM=1643 MiB | wavs=0
+
+==============================================================================
+  GROUP: B_les2_fc_off | fc_mode=False | args=--moe-slot-bank 256 --moe-decode-window 48
+==============================================================================
+  [HEALTH] Server up in 2.13s | VRAM=1264 MiB | RAM=955 MiB
+  [OMNI_INIT] ok=True in 59.18s | VRAM=12672 MiB | RAM=1505 MiB
+  [UNIT 01] prefill= 0.00s | decode=22.64s | TOTAL=22.64s/1s | VRAM=12711MiB | LISTEN | 
+  [UNIT 02] prefill= 0.00s | decode=22.56s | TOTAL=22.56s/1s | VRAM=12711MiB | LISTEN | 
+  [UNIT 03] prefill= 0.00s | decode=23.84s | TOTAL=23.84s/1s | VRAM=12710MiB | LISTEN | 
+  [UNIT 04] prefill= 0.00s | decode=24.73s | TOTAL=24.73s/1s | VRAM=12710MiB | LISTEN | 
+  [UNIT 05] prefill= 0.00s | decode=24.38s | TOTAL=24.39s/1s | VRAM=12710MiB | LISTEN | 
+  [UNIT 06] prefill= 0.00s | decode=24.45s | TOTAL=24.45s/1s | VRAM=12706MiB | LISTEN | 
+  [UNIT 07] prefill= 0.00s | decode=22.33s | TOTAL=22.33s/1s | VRAM=12632MiB | LISTEN | 
+  [UNIT 08] prefill= 0.00s | decode=22.41s | TOTAL=22.41s/1s | VRAM=12702MiB | LISTEN | 
+  [UNIT 09] prefill= 0.00s | decode=23.60s | TOTAL=23.60s/1s | VRAM=12701MiB | LISTEN | 
+  [UNIT 10] prefill= 0.00s | decode=24.25s | TOTAL=24.25s/1s | VRAM=12629MiB | LISTEN | 
+  [BREAK] interrupt latency = 2.6 ms | resp={'success': True}
+  >>> SUMMARY [B_les2_fc_off]: median=23.722s/1s (redline 1.25s) | peak_VRAM=12711 MiB | peak_RAM=1587 MiB | wavs=0
+
+==============================================================================
+  GROUP: C_les2_fc_on | fc_mode=True | args=--moe-slot-bank 256 --moe-decode-window 48
+==============================================================================
+  [HEALTH] Server up in 2.2s | VRAM=1249 MiB | RAM=912 MiB
+  [OMNI_INIT] ok=True in 48.3s | VRAM=13019 MiB | RAM=1498 MiB
+  [UNIT 01] prefill= 0.00s | decode=27.62s | TOTAL=27.62s/1s | VRAM=13067MiB | LISTEN | 
+  [UNIT 02] prefill= 0.00s | decode=43.34s | TOTAL=43.34s/1s | VRAM=13056MiB | LISTEN | 
+  [UNIT 03] prefill= 0.00s | decode=35.00s | TOTAL=35.00s/1s | VRAM=12984MiB | LISTEN | 
+  [UNIT 04] prefill= 0.00s | decode=29.45s | TOTAL=29.45s/1s | VRAM=13058MiB | SPEAK(1tok) | 上一期我们把35
+  [UNIT 05] prefill= 0.00s | decode=28.87s | TOTAL=28.87s/1s | VRAM=13074MiB | SPEAK(1tok) | 5B大模型
+  [UNIT 06] prefill= 0.00s | decode=29.04s | TOTAL=29.04s/1s | VRAM=13074MiB | SPEAK(1tok) | 硬塞进了老显
+  [UNIT 07] prefill= 0.00s | decode=25.05s | TOTAL=25.05s/1s | VRAM=13074MiB | SPEAK(1tok) | 卡，性能吊打谁？”
+  [UNIT 08] prefill= 0.00s | decode=26.99s | TOTAL=26.99s/1s | VRAM=13146MiB | SPEAK(1tok) | 然后开头要
+  [UNIT 09] prefill= 0.00s | decode=29.01s | TOTAL=29.01s/1s | VRAM=13150MiB | SPEAK(1tok) | 吸引观众，比如“你敢
+  [UNIT 10] prefill= 0.00s | decode=26.17s | TOTAL=26.18s/1s | VRAM=13148MiB | SPEAK(1tok) | 信？一块
+  [BREAK] interrupt latency = 2.9 ms | resp={'success': True}
+  >>> SUMMARY [C_les2_fc_on]: median=28.941s/1s (redline 1.25s) | peak_VRAM=13150 MiB | peak_RAM=1686 MiB | wavs=6
+
+==============================================================================
+  ALL EP12 22GB BENCHMARKS COMPLETE -> /path/to/ep12_minicpm_o55/02_assets/bench_results/bench_minicpm_o55.json
+==============================================================================

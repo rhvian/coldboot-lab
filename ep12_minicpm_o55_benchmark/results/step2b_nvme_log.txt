@@ -1,0 +1,39 @@
+==============================================================================
+  EP12 Step 2B: Copying 24.66 GB to WSL2 native NVMe ext4 (/tmp) ...
+==============================================================================
+  -> Copied to /tmp/ep12_minicpm_nvme in 342.7s
+
+==============================================================================
+  NVME EXT4 GROUP: B_nvme_les2_fc_off | fc_mode=False | LES 2.0 (256 / 48)
+==============================================================================
+  [OMNI_INIT] ok=True in 9.9s | VRAM=12633 MiB | RAM=1630 MiB
+  [UNIT 01] TOTAL= 1.91s/1s | VRAM=12673MiB | LISTEN | 
+  [UNIT 02] TOTAL= 1.85s/1s | VRAM=12673MiB | LISTEN | 
+  [UNIT 03] TOTAL= 1.93s/1s | VRAM=12673MiB | LISTEN | 
+  [UNIT 04] TOTAL= 1.98s/1s | VRAM=12673MiB | LISTEN | 
+  [UNIT 05] TOTAL= 2.05s/1s | VRAM=12673MiB | LISTEN | 
+  [UNIT 06] TOTAL= 2.05s/1s | VRAM=12673MiB | LISTEN | 
+  [UNIT 07] TOTAL= 1.81s/1s | VRAM=12673MiB | LISTEN | 
+  [UNIT 08] TOTAL= 1.75s/1s | VRAM=12673MiB | LISTEN | 
+  [UNIT 09] TOTAL= 1.89s/1s | VRAM=12673MiB | LISTEN | 
+  [UNIT 10] TOTAL= 1.94s/1s | VRAM=12673MiB | LISTEN | 
+  >>> NVME SUMMARY [B_nvme_les2_fc_off]: median=1.921s/1s (redline 1.25s) | peak_VRAM=12673 MiB | wavs=0
+
+==============================================================================
+  NVME EXT4 GROUP: C_nvme_les2_fc_on | fc_mode=True | LES 2.0 (256 / 48)
+==============================================================================
+  [OMNI_INIT] ok=True in 5.99s | VRAM=12924 MiB | RAM=1769 MiB
+  [UNIT 01] TOTAL= 2.71s/1s | VRAM=12972MiB | LISTEN | 
+  [UNIT 02] TOTAL= 4.69s/1s | VRAM=12972MiB | LISTEN | 
+  [UNIT 03] TOTAL= 4.13s/1s | VRAM=12972MiB | LISTEN | 
+  [UNIT 04] TOTAL= 3.75s/1s | VRAM=12974MiB | SPEAK(1tok) | 上一期我们把35
+  [UNIT 05] TOTAL= 4.12s/1s | VRAM=13062MiB | SPEAK(1tok) | 5B大模型
+  [UNIT 06] TOTAL= 4.04s/1s | VRAM=13058MiB | SPEAK(1tok) | 硬塞进了老显
+  [UNIT 07] TOTAL= 4.13s/1s | VRAM=13058MiB | SPEAK(1tok) | 卡，性能吊打谁？”
+  [UNIT 08] TOTAL= 3.93s/1s | VRAM=13121MiB | SPEAK(1tok) | 然后开头要
+  [UNIT 09] TOTAL= 4.21s/1s | VRAM=13121MiB | SPEAK(1tok) | 吸引观众，比如“你敢
+  [UNIT 10] TOTAL= 3.87s/1s | VRAM=13121MiB | SPEAK(1tok) | 信？一块
+  >>> NVME SUMMARY [C_nvme_les2_fc_on]: median=4.077s/1s (redline 1.25s) | peak_VRAM=13121 MiB | wavs=6
+
+Cleaning up temporary NVMe copy /tmp/ep12_minicpm_nvme ...
+ALL STEP 2B NVME BENCHMARKS COMPLETE -> /path/to/ep12_minicpm_o55/02_assets/bench_results/bench_minicpm_o55_nvme.json
