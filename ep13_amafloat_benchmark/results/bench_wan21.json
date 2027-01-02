@@ -1,0 +1,51 @@
+{
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "torch": "2.11.0+cu128",
+  "latent_shape": [
+    1,
+    16,
+    5,
+    40,
+    60
+  ],
+  "bf16": {
+    "mode": "bf16",
+    "load_s": 18.43,
+    "compress_s": 0.0,
+    "weight_vram_mib": 2719.9,
+    "peak_vram_mib": 3778.0,
+    "step_ms_runs": [
+      1444.84,
+      1450.28,
+      1454.34,
+      1457.68,
+      1460.57
+    ],
+    "step_ms_median": 1454.34,
+    "latent_sha256": "814ba634564a90655004d13aea4c9df42733d4936b88ca4cf6f8d83fcc1fb32b"
+  },
+  "amafloat": {
+    "mode": "amafloat",
+    "load_s": 7.3,
+    "compress_s": 5.49,
+    "weight_vram_mib": 1948.5,
+    "peak_vram_mib": 2996.8,
+    "step_ms_runs": [
+      1461.59,
+      1461.36,
+      1461.87,
+      1463.55,
+      1466.52
+    ],
+    "step_ms_median": 1461.87,
+    "latent_sha256": "814ba634564a90655004d13aea4c9df42733d4936b88ca4cf6f8d83fcc1fb32b"
+  },
+  "delta": {
+    "weight_vram_saved_mib": 771.4,
+    "peak_vram_saved_mib": 781.2,
+    "step_overhead_pct": 0.52,
+    "bit_exact_latent": true,
+    "max_abs_diff": 0.0,
+    "sha256_match": true
+  }
+}

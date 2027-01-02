@@ -1,0 +1,72 @@
+{
+  "qwen3_8b_win_cuda": {
+    "bf16": {
+      "label": "Win CUDA BF16 (Baseline)",
+      "rc": 0,
+      "elapsed_s": 94.78,
+      "peak_vram_mib": 17761,
+      "peak_host_ram_mib": 42068,
+      "host_ram_delta_mib": 16220,
+      "tok_s": 34.96,
+      "max_logit_diff": null,
+      "draft_accept_line": null,
+      "exact_match_vs_bf16": true,
+      "text_sha256": "5b11e2d38ec52218",
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\win_cuda_qwen3_8b_bf16_raw.txt"
+    },
+    "hz": {
+      "label": "Win CUDA --hz (Lossless Huffman)",
+      "rc": 0,
+      "elapsed_s": 87.34,
+      "peak_vram_mib": 13214,
+      "peak_host_ram_mib": 38309,
+      "host_ram_delta_mib": 12493,
+      "tok_s": 40.52,
+      "max_logit_diff": "0.0000",
+      "draft_accept_line": null,
+      "exact_match_vs_bf16": false,
+      "text_sha256": "a2b3ab7bd82fda6e",
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\win_cuda_qwen3_8b_hz_raw.txt"
+    },
+    "bitsplit": {
+      "label": "Win CUDA --bit-split (v0.4.0 Half VRAM)",
+      "rc": 0,
+      "elapsed_s": 93.91,
+      "peak_vram_mib": 9249,
+      "peak_host_ram_mib": 41627,
+      "host_ram_delta_mib": 16070,
+      "tok_s": 14.95,
+      "max_logit_diff": "0.0000",
+      "draft_accept_line": "91.7 % of 385 draft",
+      "exact_match_vs_bf16": false,
+      "text_sha256": "f5eab0960d77445c",
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\win_cuda_qwen3_8b_bitsplit_raw.txt"
+    }
+  },
+  "qwen4_35b_win_cuda": {
+    "mode_a_22gb_expert_cache": {
+      "label": "Qwen4-35B-A3B 22GB Practical (--hz --expert-cache, ctx=4096)",
+      "rc": 0,
+      "elapsed_s": 230.72,
+      "peak_vram_mib": 20251,
+      "peak_host_ram_mib": 59818,
+      "host_ram_delta_mib": 34302,
+      "tok_s": 15.57,
+      "exact_match_vs_mode_a": true,
+      "text_sha256": "f366c8ee81d195e8",
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\win_cuda_qwen4_35b_mode_a_22gb_expert_cache_raw.txt"
+    },
+    "mode_b_4gb_nvme_ssd": {
+      "label": "Qwen4-35B-A3B ~4GB Laptop Sim (NVMe SSD, RAM=8000, VRAM=400, ctx=1024)",
+      "rc": 0,
+      "elapsed_s": 168.94,
+      "peak_vram_mib": 5058,
+      "peak_host_ram_mib": 65057,
+      "host_ram_delta_mib": 40475,
+      "tok_s": 3.36,
+      "exact_match_vs_mode_a": false,
+      "text_sha256": "ba5c202dac99527d",
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\win_cuda_qwen4_35b_mode_b_4gb_nvme_ssd_raw.txt"
+    }
+  }
+}

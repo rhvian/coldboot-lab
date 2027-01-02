@@ -1,0 +1,60 @@
+{
+  "qwen3_8b": {
+    "win_cuda_bf16": {
+      "len": 1552,
+      "exact_vs_ref": true,
+      "first_diff": -1,
+      "sha16": "5b11e2d38ec52218"
+    },
+    "win_cuda_hz": {
+      "len": 1551,
+      "exact_vs_ref": false,
+      "first_diff": 1429,
+      "sha16": "a2b3ab7bd82fda6e"
+    },
+    "win_cuda_bitsplit": {
+      "len": 1634,
+      "exact_vs_ref": false,
+      "first_diff": 1429,
+      "sha16": "2ffb32f001d4935a"
+    },
+    "wsl_cuda_bf16": {
+      "len": 1544,
+      "exact_vs_ref": false,
+      "first_diff": 1430,
+      "sha16": "88f74145c7ec91e4"
+    },
+    "wsl_cuda_hz": {
+      "len": 1544,
+      "exact_vs_ref": false,
+      "first_diff": 1429,
+      "sha16": "5f73952ebe026ed0"
+    },
+    "win_vulkan_bf16": {
+      "len": 1616,
+      "exact_vs_ref": false,
+      "first_diff": 47,
+      "sha16": "1482f6debc1bc8c6"
+    },
+    "win_vulkan_hz": {
+      "len": 1615,
+      "exact_vs_ref": false,
+      "first_diff": 47,
+      "sha16": "6f53e82e09295592"
+    }
+  },
+  "qwen4_35b": {
+    "mode_a_22gb_cache": {
+      "len": 1826,
+      "exact_vs_ref": true,
+      "first_diff": -1,
+      "sha16": "aa8953787f56e640"
+    },
+    "mode_b_4gb_nvme": {
+      "len": 2182,
+      "exact_vs_ref": false,
+      "first_diff": 727,
+      "sha16": "282a999b1805efe5"
+    }
+  }
+}

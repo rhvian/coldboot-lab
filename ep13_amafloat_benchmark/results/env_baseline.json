@@ -1,0 +1,20 @@
+{
+  "gpu": "NVIDIA GeForce RTX 2080 Ti, 591.74, 22528 MiB, 7.5",
+  "ram_gb": 63.84,
+  "cpu": "Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+  "nvcc": "Build cuda_13.0.r13.0/compiler.36424714_0",
+  "amafloat_commit": "c5849438223a7bcd66d585a941e62c3b544de543",
+  "amafloat_tag": "v0.4.0",
+  "wsl2_ram_gb": 31.26,
+  "disk_io_128mb": {
+    "C_nvme": {
+      "write_mb_s": 686.9,
+      "read_mb_s": 1079.0
+    },
+    "G_storage": {
+      "write_mb_s": 310.2,
+      "read_mb_s": 1136.5
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "fixed_params": {
+    "model": "Qwen/Qwen3-8B (BF16 local safetensors)",
+    "ctx": 2048,
+    "chat": true,
+    "max_tokens": 400,
+    "ignore_eos": true,
+    "decoding": "greedy (temperature=0)",
+    "prompt": "Explain clearly how bfloat16 floating-point numbers store sign, exponent, and mantissa bits, and why entropy coding can compress neural network weights losslessly."
+  },
+  "part_a_compress_sha256": {
+    "total_orig_gb": 16.382,
+    "total_amaf_gb": 11.087,
+    "total_ratio_pct": 67.68,
+    "total_compress_s": 333.18,
+    "shards": [
+      {
+        "name": "model-00001-of-00005.safetensors",
+        "orig_bytes": 3996250744,
+        "amaf_bytes": 2741912316,
+        "ratio_pct": 68.61,
+        "compress_s": 80.7
+      },
+      {
+        "name": "model-00002-of-00005.safetensors",
+        "orig_bytes": 3993160032,
+        "amaf_bytes": 2689674342,
+        "ratio_pct": 67.36,
+        "compress_s": 80.64
+      },
+      {
+        "name": "model-00003-of-00005.safetensors",
+        "orig_bytes": 3959604768,
+        "amaf_bytes": 2667869584,
+        "ratio_pct": 67.38,
+        "compress_s": 79.64
+      },
+      {
+        "name": "model-00004-of-00005.safetensors",
+        "orig_bytes": 3187841392,
+        "amaf_bytes": 2147016940,
+        "ratio_pct": 67.35,
+        "compress_s": 64.39
+      },
+      {
+        "name": "model-00005-of-00005.safetensors",
+        "orig_bytes": 1244659840,
+        "amaf_bytes": 840533636,
+        "ratio_pct": 67.53,
+        "compress_s": 25.59
+      }
+    ],
+    "roundtrip_shard": "model-00001-of-00005.safetensors",
+    "orig_sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+    "restored_sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+    "sha256_match": true,
+    "decompress_s": 39.15
+  },
+  "part_b_qwen3_8b_5way": {
+    "cuda_bf16": {
+      "label": "WSL2 CUDA BF16 (Baseline)",
+      "rc": 0,
+      "elapsed_s": 177.08,
+      "peak_vram_mib": 17783,
+      "peak_host_ram_mib": 2892,
+      "host_ram_delta_mib": 2020,
+      "tok_s": 32.65,
+      "all_tok_s": [
+        "231.5",
+        "32.65"
+      ],
+      "logit_diff_raw": null,
+      "draft_accept_raw": null,
+      "text_vs_cuda_bf16": {
+        "exact_match": true,
+        "first_diff_char": -1
+      },
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\qwen3_8b_cuda_bf16_raw.txt"
+    },
+    "cuda_hz": {
+      "label": "WSL2 CUDA --hz (Lossless Huffman in VRAM)",
+      "rc": 0,
+      "elapsed_s": 94.09,
+      "peak_vram_mib": 13228,
+      "peak_host_ram_mib": 3878,
+      "host_ram_delta_mib": 2995,
+      "tok_s": 37.82,
+      "all_tok_s": [
+        "177.1",
+        "37.82"
+      ],
+      "logit_diff_raw": null,
+      "draft_accept_raw": null,
+      "text_vs_cuda_bf16": {
+        "exact_match": false,
+        "ref_len": 2221,
+        "cand_len": 2413,
+        "first_diff_char": 79,
+        "ref_sha256": "a55e711a93c1c9ec",
+        "cand_sha256": "b395668863ba9a57"
+      },
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\qwen3_8b_cuda_hz_raw.txt"
+    },
+    "cuda_bitsplit": {
+      "label": "WSL2 CUDA --bit-split (v0.4.0 Half VRAM + Draft/Verify)",
+      "rc": 1,
+      "elapsed_s": 24.81,
+      "peak_vram_mib": 3816,
+      "peak_host_ram_mib": 2895,
+      "host_ram_delta_mib": 1854,
+      "tok_s": null,
+      "all_tok_s": [],
+      "logit_diff_raw": null,
+      "draft_accept_raw": null,
+      "text_vs_cuda_bf16": {
+        "exact_match": false,
+        "ref_len": 2221,
+        "cand_len": 61,
+        "first_diff_char": 0,
+        "ref_sha256": "a55e711a93c1c9ec",
+        "cand_sha256": "79d786dde2356420"
+      },
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\qwen3_8b_cuda_bitsplit_raw.txt"
+    },
+    "win_vulkan_bf16": {
+      "label": "Windows Vulkan BF16 (Baseline)",
+      "rc": 0,
+      "elapsed_s": 46.58,
+      "peak_vram_mib": 17483,
+      "peak_host_ram_mib": 46114,
+      "host_ram_delta_mib": 14668,
+      "tok_s": 35.28,
+      "all_tok_s": [
+        "188.1",
+        "35.28"
+      ],
+      "logit_diff_raw": null,
+      "draft_accept_raw": null,
+      "text_vs_cuda_bf16": {
+        "exact_match": false,
+        "ref_len": 2221,
+        "cand_len": 2190,
+        "first_diff_char": 9,
+        "ref_sha256": "a55e711a93c1c9ec",
+        "cand_sha256": "00bc2140e5bca95d"
+      },
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\qwen3_8b_win_vulkan_bf16_raw.txt"
+    },
+    "win_vulkan_hz": {
+      "label": "Windows Vulkan --hz (pip/Release Build)",
+      "rc": 0,
+      "elapsed_s": 49.46,
+      "peak_vram_mib": 13001,
+      "peak_host_ram_mib": 38840,
+      "host_ram_delta_mib": 10784,
+      "tok_s": 40.63,
+      "all_tok_s": [
+        "136.9",
+        "40.63"
+      ],
+      "logit_diff_raw": null,
+      "draft_accept_raw": null,
+      "text_vs_cuda_bf16": {
+        "exact_match": false,
+        "ref_len": 2221,
+        "cand_len": 2205,
+        "first_diff_char": 9,
+        "ref_sha256": "a55e711a93c1c9ec",
+        "cand_sha256": "81526c5028f5ad71"
+      },
+      "raw_log": "G:\\mycode\\ai_video_studio\\ep13_amafloat\\02_assets\\bench_results\\qwen3_8b_win_vulkan_hz_raw.txt"
+    }
+  }
+}
